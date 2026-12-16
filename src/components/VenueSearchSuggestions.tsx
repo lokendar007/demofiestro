@@ -247,6 +247,7 @@ interface VenueSearchSuggestionsProps {
   containerRef?: React.RefObject<HTMLElement | null>;
   className?: string;
   variant?: "dropdown" | "modal";
+  onQueryChange?: (val: string) => void;
   style?: React.CSSProperties;
   city?: string;
   cityVenues?: any[];
@@ -262,6 +263,7 @@ export default function VenueSearchSuggestions({
   containerRef,
   className = "",
   variant = "dropdown",
+  onQueryChange,
   style,
   city,
   cityVenues,
@@ -525,47 +527,96 @@ export default function VenueSearchSuggestions({
       onClick={(e) => e.stopPropagation()}
     >
       {variant === "modal" && (
-        <div
-          style={{
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "space-between",
-            marginBottom: "14px",
-            paddingBottom: "10px",
-            borderBottom: "1px solid #f0e9e4",
-          }}
-        >
-          <span
+        <>
+          <div
             style={{
-              fontWeight: 600,
-              fontSize: "16px",
-              color: "#232323",
-            }}
-          >
-            Search Venues & Destinations
-          </span>
-          <button
-            type="button"
-            onClick={onClose}
-            aria-label="Close search popup"
-            style={{
-              width: "32px",
-              height: "32px",
-              borderRadius: "50%",
-              border: "1px solid #e6ddd6",
-              backgroundColor: "#faf6f3",
-              color: "#232323",
-              fontSize: "18px",
-              lineHeight: 1,
               display: "flex",
               alignItems: "center",
-              justifyContent: "center",
-              cursor: "pointer",
+              justifyContent: "space-between",
+              marginBottom: "12px",
             }}
           >
-            &times;
-          </button>
-        </div>
+            <span
+              style={{
+                fontWeight: 600,
+                fontSize: "16px",
+                color: "#232323",
+              }}
+            >
+              Search Venues &amp; Destinations
+            </span>
+            <button
+              type="button"
+              onClick={onClose}
+              aria-label="Close search popup"
+              style={{
+                width: "32px",
+                height: "32px",
+                borderRadius: "50%",
+                border: "1px solid #e6ddd6",
+                backgroundColor: "#faf6f3",
+                color: "#232323",
+                fontSize: "18px",
+                lineHeight: 1,
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "center",
+                cursor: "pointer",
+              }}
+            >
+              &times;
+            </button>
+          </div>
+          {onQueryChange && (
+            <div
+              style={{
+                display: "flex",
+                alignItems: "center",
+                gap: "10px",
+                padding: "10px 14px",
+                borderRadius: "12px",
+                border: "1.5px solid #f2612d",
+                backgroundColor: "#fffaf7",
+                marginBottom: "16px",
+              }}
+            >
+              <i className="bi bi-search" style={{ color: "#f2612d", fontSize: "15px" }} />
+              <input
+                type="text"
+                autoFocus
+                value={query}
+                onChange={(e) => onQueryChange(e.target.value)}
+                placeholder='Search venues, cities, e.g. "Taj Rambagh Palace"...'
+                style={{
+                  border: "none",
+                  outline: "none",
+                  background: "transparent",
+                  width: "100%",
+                  fontSize: "14px",
+                  color: "#232323",
+                }}
+              />
+              {query && (
+                <button
+                  type="button"
+                  onClick={() => onQueryChange("")}
+                  aria-label="Clear search"
+                  style={{
+                    background: "none",
+                    border: "none",
+                    color: "#8c827a",
+                    fontSize: "16px",
+                    cursor: "pointer",
+                    padding: 0,
+                    lineHeight: 1,
+                  }}
+                >
+                  &times;
+                </button>
+              )}
+            </div>
+          )}
+        </>
       )}
       {/* Top subtle loading indicator */}
       {isLoading && (

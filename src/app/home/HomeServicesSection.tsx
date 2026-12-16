@@ -80,7 +80,25 @@ const SERVICES = [
 
 export default function HomeServicesSection() {
   const [activeDot, setActiveDot] = useState(0);
+  const viewportRef = useRef<HTMLDivElement>(null);
   const totalDots = SERVICES.length - 3; // 5 positions for 8 cards showing 4 at a time
+
+  const handleViewportScroll = () => {
+    const el = viewportRef.current;
+    if (!el || el.clientWidth === 0) return;
+    if (typeof window !== "undefined" && window.innerWidth <= 600) {
+      const idx = Math.round(el.scrollLeft / (el.clientWidth * 0.85));
+      setActiveDot(Math.min(Math.max(idx, 0), totalDots - 1));
+    }
+  };
+
+  const handleDotClick = (idx: number) => {
+    setActiveDot(idx);
+    const el = viewportRef.current;
+    if (el && typeof window !== "undefined" && window.innerWidth <= 600) {
+      el.scrollTo({ left: idx * (el.clientWidth * 0.85), behavior: "smooth" });
+    }
+  };
 
   return (
     <section className={styles.servicesWrapper}>
@@ -97,12 +115,20 @@ export default function HomeServicesSection() {
           </p>
         </div>
 
-        <div className={styles.servicesViewport}>
+        <div
+          ref={viewportRef}
+          onScroll={handleViewportScroll}
+          className={styles.servicesViewport}
+        >
           <div
             className={styles.servicesGrid}
-            style={{
-              transform: `translateX(calc(-${activeDot} * (25% + 6px)))`,
-            }}
+            style={
+              typeof window !== "undefined" && window.innerWidth <= 600
+                ? undefined
+                : {
+                    transform: `translateX(calc(-${activeDot} * (25% + 6px)))`,
+                  }
+            }
           >
             {SERVICES.map((item) => (
               <div key={item.title} className={styles.serviceCard}>
@@ -123,7 +149,7 @@ export default function HomeServicesSection() {
               key={idx}
               type="button"
               aria-label={`Slide ${idx + 1}`}
-              onClick={() => setActiveDot(idx)}
+              onClick={() => handleDotClick(idx)}
               className={`${styles.servicesDot} ${
                 activeDot === idx ? styles.servicesDotActive : ""
               }`}

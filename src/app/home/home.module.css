@@ -1180,7 +1180,7 @@ select.modalInput {
   gap: 10px;
 }
 
-@media (max-width: 1299px) {
+@media (max-width: 1399px) {
   .realWedFourGrid {
     grid-template-columns: repeat(3, 1fr);
   }
@@ -1448,7 +1448,7 @@ select.modalInput {
   background-color: var(--fiestro-orange-hover);
 }
 
-@media (max-width: 1299px) {
+@media (max-width: 1399px) {
   .realWedFourGrid {
     grid-template-columns: repeat(3, 1fr);
   }
@@ -2001,6 +2001,10 @@ select.modalInput {
     flex: 0 0 calc(50% - 8px);
     scroll-snap-align: start;
   }
+
+  .featuredSubLabel {
+    display: none;
+  }
 }
 
 /* Real Weddings (Redesigned) */
@@ -2243,8 +2247,12 @@ select.modalInput {
 /* Real Weddings 4-Column Grid */
 .realWedFourGrid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 22px;
+}
+
+.realWedFourGrid > *:nth-child(n + 4) {
+  display: none;
 }
 
 .realWedFourCard {
@@ -2345,7 +2353,7 @@ select.modalInput {
   gap: 5px;
 }
 
-@media (max-width: 1299px) {
+@media (max-width: 1399px) {
   .realWedFourGrid {
     grid-template-columns: repeat(3, 1fr);
   }
@@ -2447,6 +2455,17 @@ select.modalInput {
   .realWedWrapper,
   .faqWrapper {
     padding: 20px 10px !important;
+  }
+
+  .servicesViewport {
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .servicesViewport::-webkit-scrollbar {
+    display: none;
   }
 
   .destTabs {

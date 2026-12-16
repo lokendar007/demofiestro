@@ -1500,6 +1500,7 @@ export default function VenuesClient({ initialData }: { initialData?: VenuesPage
                   <VenueSearchSuggestions
                     variant="modal"
                     query={searchKeyword}
+                    onQueryChange={setSearchKeyword}
                     isOpen={mobileSearchOpen}
                     onClose={() => setMobileSearchOpen(false)}
                     onSelectTerm={handleSelectSuggestionTerm}
@@ -1602,6 +1603,7 @@ export default function VenuesClient({ initialData }: { initialData?: VenuesPage
                           <VenueSearchSuggestions
                             variant="modal"
                             query={searchKeyword}
+                            onQueryChange={setSearchKeyword}
                             isOpen={desktopSearchOpen}
                             onClose={() => setDesktopSearchOpen(false)}
                             onSelectTerm={handleSelectSuggestionTerm}

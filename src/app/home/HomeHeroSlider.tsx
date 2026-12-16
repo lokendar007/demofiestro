@@ -7,19 +7,19 @@ const HERO_SLIDES = [
   {
     tag: "KERALA BACKWATERS",
     title: "Serene Backwater & Heritage Weddings",
-    image: "/img/hero/kerala-wedding.jpg",
+    image: "/img/kerla-hotel.jpg",
     href: "/venues",
   },
   {
     tag: "SIGNATURE HERITAGE",
     title: "The Royal Rajasthan Collection",
-    image: "/img/hero/rajasthan-wedding.jpg",
+    image: "/img/shapura-house.jpg",
     href: "/destination-wedding-in-udaipur",
   },
   {
     tag: "COASTAL LUXURY",
     title: "Sunlit Beachfront Celebrations",
-    image: "/img/hero/goa-wedding.jpg",
+    image: "/img/maldives.webp",
     href: "/destination-wedding-planner-in-goa",
   },
   {
