@@ -3,6 +3,8 @@ import { Metadata } from "next";
 import StatsSection from "@/components/StatsSection";
 import FeaturedPlatformsSection from "@/components/FeaturedPlatformsSection";
 import { fetchAboutUsPage } from "@/services/pagesService";
+import AboutVisionMissionMobileTabs from "@/components/AboutVisionMissionMobileTabs";
+import AboutCreatorBio from "@/components/AboutCreatorBio";
 
 export const dynamic = "force-dynamic";
 export const revalidate = 0;
@@ -81,7 +83,7 @@ export default async function AboutUsPage() {
         <main className="flex-grow-1">
           <div className="container-width-1">
             {/* Section 1: Page Title & Intro Paragraphs */}
-            <section className="text-center" aria-labelledby="about-main-heading">
+            <section className="text-center about-mobile-hero-card" aria-labelledby="about-main-heading">
               <h1 id="about-main-heading" className="about-page-title mb-3">
                 {hero.title}
               </h1>
@@ -92,8 +94,10 @@ export default async function AboutUsPage() {
             </section>
           </div>
           <div className="container-width top-bottom-space pb-5">
-            {/* Section 2: Our Vision & Our Mission (Alternating Rows) */}
+            {/* Section 2: Our Vision & Our Mission */}
             <section className="" aria-label="Our Vision and Mission">
+              <AboutVisionMissionMobileTabs vision={vision} mission={mission} />
+              <div className="d-none d-md-block">
               {/* Row 1: Our Vision */}
               <div className="row about-vision-mission-row gy-4 gx-lg-5 align-items-center">
                 <div className="col-12 col-lg-6 about-content-col">
@@ -113,11 +117,10 @@ export default async function AboutUsPage() {
                   </div>
                 </div>
               </div>
-
-
+              </div>
             </section>
           </div>
-          <section className="top-bottom-space pt-3">
+          <section className="top-bottom-space pt-3 d-none d-md-block">
             <div className="container-width">
               {/* Row 2: Our Mission */}
               <div className="row about-vision-mission-row gy-4 gx-lg-5 align-items-center">
@@ -145,7 +148,7 @@ export default async function AboutUsPage() {
             <section className="" aria-label="Meet The Creators">
               <h2 className="about-page-title text-center mb-5">{creators.title}</h2>
 
-              <div className="d-flex flex-column gap-5">
+              <div className="d-flex flex-column gap-5 creators-mobile-row">
                 {creators.creators?.map((creator, index) => {
                   const isEven = index % 2 === 0;
                   return (
@@ -156,7 +159,7 @@ export default async function AboutUsPage() {
                             <div className="col-12 col-lg-7 pb-4 pb-md-5">
                               <h3 className="creator-name mb-4">{creator.name}</h3>
                               <h4 className="creator-role mb-2">{creator.role}</h4>
-                              <p className="creator-bio mb-0">{creator.bio}</p>
+                              <AboutCreatorBio bio={creator.bio} />
                             </div>
                             <div className="col-12 col-lg-5 text-center d-flex align-items-end justify-content-center">
                               <div className="creator-img-wrapper">
@@ -188,7 +191,7 @@ export default async function AboutUsPage() {
                             <div className="col-12 col-lg-7 order-1 order-lg-2 pb-4 pb-md-5">
                               <h3 className="creator-name mb-3">{creator.name}</h3>
                               <h4 className="creator-role mb-3">{creator.role}</h4>
-                              <p className="creator-bio mb-0">{creator.bio}</p>
+                              <AboutCreatorBio bio={creator.bio} />
                             </div>
                           </>
                         )}

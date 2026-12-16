@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useRef, useState } from "react";
 import styles from "./home.module.css";
 
 interface CityItem {
@@ -98,9 +98,29 @@ export default function HomeVenuesSection({
 
   const [selectedCity, setSelectedCity] = useState<string>(defaultCity);
   const [venues, setVenues] = useState<VenueItem[]>(initialVenues);
+  const [activeVenueIdx, setActiveVenueIdx] = useState(0);
+  const venuesGridRef = useRef<HTMLDivElement>(null);
+
+  const handleVenuesScroll = () => {
+    const el = venuesGridRef.current;
+    if (!el || el.clientWidth === 0) return;
+    const step = el.clientWidth + 16;
+    const idx = Math.round(el.scrollLeft / step);
+    setActiveVenueIdx(Math.min(Math.max(idx, 0), Math.max(displayedVenues.length - 1, 0)));
+  };
+
+  const scrollToVenue = (idx: number) => {
+    const el = venuesGridRef.current;
+    if (!el) return;
+    const step = el.clientWidth + 16;
+    el.scrollTo({ left: idx * step, behavior: "smooth" });
+    setActiveVenueIdx(idx);
+  };
 
   const handleCityClick = (cityName: string) => {
     setSelectedCity(cityName);
+    setActiveVenueIdx(0);
+    venuesGridRef.current?.scrollTo({ left: 0, behavior: "smooth" });
   };
 
   const displayedVenues = venues.slice(0, 4);
@@ -158,7 +178,11 @@ export default function HomeVenuesSection({
           </a>
         </div>
 
-        <div className={styles.topVenuesGrid}>
+        <div
+          ref={venuesGridRef}
+          onScroll={handleVenuesScroll}
+          className={styles.topVenuesGrid}
+        >
           {displayedVenues.map((v, idx) => {
             const title = v.name || v.title || "Luxury Palace Resort";
             const img =
@@ -212,6 +236,22 @@ export default function HomeVenuesSection({
             );
           })}
         </div>
+
+        {displayedVenues.length > 1 && (
+          <div className={styles.realWedMobileDots}>
+            {displayedVenues.map((_, idx) => (
+              <button
+                key={idx}
+                type="button"
+                aria-label={`Venue ${idx + 1}`}
+                onClick={() => scrollToVenue(idx)}
+                className={`${styles.realWedMobileDot} ${
+                  activeVenueIdx === idx ? styles.realWedMobileDotActive : ""
+                }`}
+              />
+            ))}
+          </div>
+        )}
       </div>
     </section>
   );

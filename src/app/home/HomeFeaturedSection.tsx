@@ -1,4 +1,6 @@
-import React from "react";
+"use client";
+
+import React, { useRef, useState } from "react";
 import styles from "./home.module.css";
 
 interface PlatformItem {
@@ -32,7 +34,26 @@ export default function HomeFeaturedSection({
   title,
   platforms = [],
 }: HomeFeaturedSectionProps) {
+  const [activeIdx, setActiveIdx] = useState(0);
+  const gridRef = useRef<HTMLDivElement>(null);
+
   if (!platforms || platforms.length === 0) return null;
+
+  const handleScroll = () => {
+    const el = gridRef.current;
+    if (!el || el.clientWidth === 0) return;
+    const step = el.clientWidth / 2;
+    const idx = Math.round(el.scrollLeft / step);
+    setActiveIdx(Math.min(Math.max(idx, 0), platforms.length - 1));
+  };
+
+  const scrollToSlide = (idx: number) => {
+    const el = gridRef.current;
+    if (!el) return;
+    const step = el.clientWidth / 2;
+    el.scrollTo({ left: idx * step, behavior: "smooth" });
+    setActiveIdx(idx);
+  };
 
   return (
     <section className={styles.featuredWrapper}>
@@ -46,7 +67,11 @@ export default function HomeFeaturedSection({
           </p>
         </div>
 
-        <div className={styles.featuredGrid}>
+        <div
+          ref={gridRef}
+          onScroll={handleScroll}
+          className={styles.featuredGrid}
+        >
           {platforms.map((p, idx) => {
             const name = p.name || p.title || `Platform ${idx + 1}`;
             const logo =
@@ -94,6 +119,20 @@ export default function HomeFeaturedSection({
         <div className={styles.featuredFooterNote}>
           <span className={styles.featuredFooterStar}>&#9734;</span>
           Celebrating love, backed by trusted names
+        </div>
+
+        <div className={styles.realWedMobileDots}>
+          {platforms.map((_, idx) => (
+            <button
+              key={idx}
+              type="button"
+              aria-label={`Slide ${idx + 1}`}
+              onClick={() => scrollToSlide(idx)}
+              className={`${styles.realWedMobileDot} ${
+                activeIdx === idx ? styles.realWedMobileDotActive : ""
+              }`}
+            />
+          ))}
         </div>
       </div>
     </section>

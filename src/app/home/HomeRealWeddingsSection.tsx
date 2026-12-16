@@ -1,4 +1,6 @@
-import React from "react";
+"use client";
+
+import React, { useRef, useState } from "react";
 import styles from "./home.module.css";
 
 interface WeddingItem {
@@ -52,10 +54,27 @@ export default function HomeRealWeddingsSection({
   description,
   weddings = [],
 }: HomeRealWeddingsSectionProps) {
+  const [activeIdx, setActiveIdx] = useState(0);
+  const gridRef = useRef<HTMLDivElement>(null);
+
   const items =
     weddings && weddings.length >= 4
       ? weddings.slice(0, 4)
       : [...(weddings || []), ...FALLBACK_WEDDINGS].slice(0, 4);
+
+  const handleScroll = () => {
+    const el = gridRef.current;
+    if (!el || el.clientWidth === 0) return;
+    const idx = Math.round(el.scrollLeft / el.clientWidth);
+    setActiveIdx(Math.min(Math.max(idx, 0), items.length - 1));
+  };
+
+  const scrollToSlide = (idx: number) => {
+    const el = gridRef.current;
+    if (!el) return;
+    el.scrollTo({ left: idx * el.clientWidth, behavior: "smooth" });
+    setActiveIdx(idx);
+  };
 
   return (
     <section className={styles.realWedWrapper}>
@@ -67,7 +86,11 @@ export default function HomeRealWeddingsSection({
           )}
         </div>
 
-        <div className={styles.realWedFourGrid}>
+        <div
+          ref={gridRef}
+          onScroll={handleScroll}
+          className={styles.realWedFourGrid}
+        >
           {items.map((w, idx) => {
             const name = w.couple_name || w.title || w.name || "Real Wedding";
             const venue = w.venue || w.location || "Rajasthan, India";
@@ -115,6 +138,20 @@ export default function HomeRealWeddingsSection({
               </a>
             );
           })}
+        </div>
+
+        <div className={styles.realWedMobileDots}>
+          {items.map((_, idx) => (
+            <button
+              key={idx}
+              type="button"
+              aria-label={`Slide ${idx + 1}`}
+              onClick={() => scrollToSlide(idx)}
+              className={`${styles.realWedMobileDot} ${
+                activeIdx === idx ? styles.realWedMobileDotActive : ""
+              }`}
+            />
+          ))}
         </div>
       </div>
     </section>

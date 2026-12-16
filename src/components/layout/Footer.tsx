@@ -165,6 +165,11 @@ export default function Footer({ menuItems = [] }: FooterProps) {
   const globalSection = findMenuSection("global");
   const typesSection = findMenuSection("type");
   const servicesSection = findMenuSection("service");
+  const [expandedMenus, setExpandedMenus] = useState<Record<string, boolean>>({});
+
+  const toggleMenu = (key: string) => {
+    setExpandedMenus((prev) => ({ ...prev, [key]: !prev[key] }));
+  };
 
   const renderLinks = (
     items: MenuItem[] | undefined,
@@ -172,35 +177,71 @@ export default function Footer({ menuItems = [] }: FooterProps) {
     isMobile: boolean = false
   ) => {
     const linkClass = isMobile ? "footer-mobile-link-item" : "footer-link-item";
+    const menuKey = `${isMobile ? "m" : "d"}-${defaultItems[0]?.label || "menu"}`;
+    const isExpanded = !!expandedMenus[menuKey];
+
+    const renderToggle = (total: number) =>
+      total > 5 ? (
+        <li key={`${menuKey}-toggle`}>
+          <button
+            type="button"
+            onClick={() => toggleMenu(menuKey)}
+            style={{
+              background: "none",
+              border: "none",
+              padding: 0,
+              marginTop: "4px",
+              color: "#f2612d",
+              fontWeight: 600,
+              fontSize: "0.9rem",
+              cursor: "pointer",
+            }}
+          >
+            {isExpanded ? "Read Less" : "Read More"}
+          </button>
+        </li>
+      ) : null;
 
     if (items && items.length > 0) {
-      return items.map((item) => (
-        <li key={item.id || item.uuid || item.label}>
-          <Link
-            href={getResolvedUrl(item)}
-            className={`${linkClass} ${item.css_class || ""}`.trim()}
-            target={item.open_in_new_tab ? "_blank" : undefined}
-            rel={item.open_in_new_tab ? "noopener noreferrer" : undefined}
-          >
-            {item.label}
-          </Link>
-        </li>
-      ));
+      const visibleItems = isExpanded ? items : items.slice(0, 5);
+      return (
+        <>
+          {visibleItems.map((item) => (
+            <li key={item.id || item.uuid || item.label}>
+              <Link
+                href={getResolvedUrl(item)}
+                className={`${linkClass} ${item.css_class || ""}`.trim()}
+                target={item.open_in_new_tab ? "_blank" : undefined}
+                rel={item.open_in_new_tab ? "noopener noreferrer" : undefined}
+              >
+                {item.label}
+              </Link>
+            </li>
+          ))}
+          {renderToggle(items.length)}
+        </>
+      );
     }
 
-    return defaultItems.map((item, idx) => (
-      <li key={idx}>
-        <Link href={item.url} className={linkClass}>
-          {item.label}
-        </Link>
-      </li>
-    ));
+    const visibleDefaults = isExpanded ? defaultItems : defaultItems.slice(0, 5);
+    return (
+      <>
+        {visibleDefaults.map((item, idx) => (
+          <li key={idx}>
+            <Link href={item.url} className={linkClass}>
+              {item.label}
+            </Link>
+          </li>
+        ))}
+        {renderToggle(defaultItems.length)}
+      </>
+    );
   };
 
   return (
     <>
       {/* Footer Section */}
-      <footer className="footer-section pb-3">
+      <footer className="footer-section pb-3" style={{ backgroundColor: "#fffaf7" }}>
         <div className="container-width">
           {/* Desktop Footer View */}
           <div className="d-none d-lg-block">
@@ -363,7 +404,7 @@ export default function Footer({ menuItems = [] }: FooterProps) {
           {/* Mobile Footer View */}
           <div className="d-block d-lg-none py-2">
             {/* 1. Brand Logo, Tagline, Socials & Contact */}
-            <div className="mb-4">
+            <div className="mb-4 text-center">
               <div className="mb-3">
                 <Image
                   src="/img/fiestro-logo.svg"
@@ -376,7 +417,7 @@ export default function Footer({ menuItems = [] }: FooterProps) {
               <h3 className="footer-mobile-tagline mb-3">Creating Unforgettable Events</h3>
 
               {/* 5 Social Media Buttons (Instagram 1st with orange bg, then WhatsApp, YouTube, Facebook, Pinterest) */}
-              <div className="d-flex align-items-center gap-2 gap-sm-3 mb-4">
+              <div className="d-flex align-items-center justify-content-center gap-2 gap-sm-3 mb-4">
                 <a
                   href="https://www.instagram.com/fiestroeventswedding"
                   target="_blank"
@@ -425,7 +466,7 @@ export default function Footer({ menuItems = [] }: FooterProps) {
               </div>
 
               {/* Contact Details in a single horizontal row (Phone | Email | Find Us On Google) */}
-              <div className="d-flex align-items-center flex-wrap gap-2 text-nowrap">
+              <div className="d-flex align-items-center justify-content-center flex-wrap gap-2 text-nowrap">
                 <a href="tel:+91-7838426565" className="footer-mobile-contact-link d-flex align-items-center gap-1">
                   <i className="bi bi-telephone"></i>
                   <span>+91-7838426565</span>

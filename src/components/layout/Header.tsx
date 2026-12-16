@@ -738,7 +738,7 @@ export default function Header({ menuItems = DEFAULT_HEADER_MENU }: HeaderProps)
               <button
                 type="button"
                 className="mobile-nav-toggle p-0 border-0 bg-transparent"
-                onClick={() => setIsMobileOpen(true)}
+                onClick={() => setIsMobileOpen((prev) => !prev)}
                 aria-label="Open Navigation Menu"
                 aria-expanded={isMobileOpen}
               >
@@ -748,6 +748,12 @@ export default function Header({ menuItems = DEFAULT_HEADER_MENU }: HeaderProps)
                   width={24}
                   height={24}
                   className="mobile-nav-grid-icon"
+                  style={{
+                    transition: "transform 0.3s cubic-bezier(0.16, 1, 0.3, 1)",
+                    transform: isMobileOpen
+                      ? "rotate(90deg) scale(0.9)"
+                      : "rotate(0deg) scale(1)",
+                  }}
                 />
               </button>
             </div>

@@ -31,7 +31,7 @@ export default function PopularSearchesSection({ data }: PopularSearchesSectionP
 
   return (
     <section className="popular-searches-section top-bottom-space">
-      <div className="container-width py-2">
+      <div className="container-width">
         <h2 className="popular-searches-title">{sectionTitle}</h2>
         <div className="popular-searches-grid">
           {popularSearches.map((item, idx) => {

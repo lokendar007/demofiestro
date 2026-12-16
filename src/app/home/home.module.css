@@ -7,7 +7,8 @@
 }
 
 .heroInner {
-  max-width: 1360px;
+  width: 92%;
+  max-width: none;
   margin: 0 auto;
 }
 
@@ -302,8 +303,34 @@
 }
 
 @media (max-width: 991px) {
+  .home-module__gsEHRa__servicesWrapper {
+    font-family: var(--font-jost);
+    padding: 26px 20px;
+}
+  footer.footer-section.pb-3 {
+    padding: 50px 0px!important;
+}
+  .home-module__gsEHRa__heroCardsGrid {
+    margin-bottom: 0px!important;
+}
   .heroCardsGrid {
-    grid-template-columns: 1fr;
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 16px;
+    margin-bottom: 0;
+    padding-bottom: 0;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .heroCardsGrid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .heroCardsGrid > * {
+    flex: 0 0 100%;
+    scroll-snap-align: start;
   }
 
   .heroCard,
@@ -317,6 +344,73 @@
 }
 
 @media (max-width: 575px) {
+  .heroSection {
+    background: #ffffff;
+    padding-bottom: 16px;
+  }
+
+  .destWrapper {
+    padding-top: 12px;
+  }
+
+  .heroInner {
+    background: linear-gradient(180deg, #fdf9f5 0%, #f9f0e6 100%);
+    border: 1px solid #eadfd6;
+    border-radius: 28px;
+    padding: 36px 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+  }
+
+  .heroTitle {
+    font-size: 2.35rem;
+    line-height: 1.12;
+    margin-bottom: 18px;
+    text-align: center;
+  }
+
+  .heroWordSlider {
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .heroWordTrack span {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .heroSubtitle {
+    font-size: 1.125rem;
+    line-height: 1.65;
+    color: #524b46;
+    margin-bottom: 28px;
+  }
+
+  .heroBadge {
+    background: #ffffff;
+    border: 1px solid #e7ddd6;
+    color: #1f1f1f;
+  }
+
+  .heroBadgeDot {
+    background-color: #f2612d;
+  }
+
+  .heroActions {
+    width: 100%;
+  }
+
+  .heroBtnPrimary {
+    width: 100%;
+    justify-content: center;
+    padding: 16px 24px;
+    font-size: 1.05rem;
+  }
+
+  .heroBtnSecondary {
+    display: none;
+  }
+
   .heroStatsBar {
     grid-template-columns: 1fr;
   }
@@ -632,7 +726,8 @@ select.modalInput {
 }
 
 .destContainer {
-  max-width: 1460px;
+  width: 92%;
+  max-width: none;
   margin: 0 auto;
   background-color: #ffffff;
   border: 1px solid #ece7e2;
@@ -912,7 +1007,22 @@ select.modalInput {
   }
 
   .destGrid {
-    grid-template-columns: 1fr;
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 16px;
+    padding-bottom: 8px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .destGrid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .destGrid > * {
+    flex: 0 0 100%;
+    scroll-snap-align: start;
   }
 }
 
@@ -923,7 +1033,8 @@ select.modalInput {
 }
 
 .servicesContainer {
-  max-width: 1360px;
+  width: 92%;
+  max-width: none;
   margin: 0 auto;
 }
 
@@ -1069,10 +1180,33 @@ select.modalInput {
   gap: 10px;
 }
 
+@media (max-width: 1299px) {
+  .realWedFourGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .realWedFourGrid > *:nth-child(n + 4) {
+    display: none;
+  }
+}
+
 @media (max-width: 1100px) {
   .servicesGrid {
     grid-auto-columns: calc((100% - 24px) / 2);
   }
+}
+
+.destWrapper,
+.venuesWrapper,
+.servicesWrapper,
+.homeStatsBanner,
+.wTypesWrapper,
+.featuredWrapper,
+.realWedWrapper,
+.faqWrapper {
+  padding-top: 40px !important;
+  padding-bottom: 40px !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
 }
 
 @media (max-width: 600px) {
@@ -1088,7 +1222,8 @@ select.modalInput {
 }
 
 .venuesContainer {
-  max-width: 1460px;
+  width: 92%;
+  max-width: none;
   margin: 0 auto;
 }
 
@@ -1313,6 +1448,15 @@ select.modalInput {
   background-color: var(--fiestro-orange-hover);
 }
 
+@media (max-width: 1299px) {
+  .realWedFourGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .realWedFourGrid > *:nth-child(n + 4) {
+    display: none;
+  }
+}
+
 @media (max-width: 1100px) {
   .venuesCitiesGrid {
     grid-template-columns: repeat(3, 1fr);
@@ -1323,13 +1467,60 @@ select.modalInput {
   }
 }
 
+.destWrapper,
+.venuesWrapper,
+.servicesWrapper,
+.homeStatsBanner,
+.wTypesWrapper,
+.featuredWrapper,
+.realWedWrapper,
+.faqWrapper {
+  padding-top: 40px !important;
+  padding-bottom: 40px !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
 @media (max-width: 600px) {
   .venuesCitiesGrid {
-    grid-template-columns: repeat(2, 1fr);
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 14px;
+    padding-top: 12px;
+    padding-bottom: 8px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .venuesCitiesGrid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .venuesCitiesGrid > * {
+    flex: 0 0 calc(33.333% - 10px);
+    scroll-snap-align: start;
   }
 
   .topVenuesGrid {
-    grid-template-columns: 1fr;
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 16px;
+    padding-bottom: 8px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .topVenuesGrid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .topVenuesGrid > * {
+    flex: 0 0 100%;
+    scroll-snap-align: start;
   }
 }
 
@@ -1343,7 +1534,8 @@ select.modalInput {
 }
 
 .homeStatsContainer {
-  max-width: 1200px;
+  width: 92%;
+  max-width: none;
   margin: 0 auto;
 }
 
@@ -1391,9 +1583,27 @@ select.modalInput {
 }
 
 @media (max-width: 640px) {
+  .homeStatsTitle {
+    text-align: center;
+  }
+
   .homeStatsGrid {
-    grid-template-columns: 1fr;
-    gap: 28px;
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 16px;
+    padding-bottom: 8px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .homeStatsGrid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .homeStatsGrid > * {
+    flex: 0 0 100%;
+    scroll-snap-align: start;
   }
 }
 
@@ -1404,7 +1614,8 @@ select.modalInput {
 }
 
 .wTypesContainer {
-  max-width: 1460px;
+  width: 92%;
+  max-width: none;
   margin: 0 auto;
 }
 
@@ -1565,6 +1776,20 @@ select.modalInput {
   }
 }
 
+.destWrapper,
+.venuesWrapper,
+.servicesWrapper,
+.homeStatsBanner,
+.wTypesWrapper,
+.featuredWrapper,
+.realWedWrapper,
+.faqWrapper {
+  padding-top: 40px !important;
+  padding-bottom: 40px !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
 @media (max-width: 600px) {
   .wTypesTrack {
     grid-auto-columns: 100%;
@@ -1578,7 +1803,8 @@ select.modalInput {
 }
 
 .featuredContainer {
-  max-width: 1460px;
+  width: 92%;
+  max-width: none;
   margin: 0 auto;
   background-color: #fffaf7;
   border: 1px solid #ece7e2;
@@ -1738,13 +1964,42 @@ select.modalInput {
   }
 }
 
+.destWrapper,
+.venuesWrapper,
+.servicesWrapper,
+.homeStatsBanner,
+.wTypesWrapper,
+.featuredWrapper,
+.realWedWrapper,
+.faqWrapper {
+  padding-top: 40px !important;
+  padding-bottom: 40px !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
 @media (max-width: 600px) {
   .featuredContainer {
     padding: 32px 20px;
   }
 
   .featuredGrid {
-    grid-template-columns: 1fr;
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 16px;
+    padding-bottom: 8px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .featuredGrid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .featuredGrid > * {
+    flex: 0 0 calc(50% - 8px);
+    scroll-snap-align: start;
   }
 }
 
@@ -1755,7 +2010,8 @@ select.modalInput {
 }
 
 .realWedContainer {
-  max-width: 1460px;
+  width: 92%;
+  max-width: none;
   margin: 0 auto;
 }
 
@@ -1928,6 +2184,20 @@ select.modalInput {
   }
 }
 
+.destWrapper,
+.venuesWrapper,
+.servicesWrapper,
+.homeStatsBanner,
+.wTypesWrapper,
+.featuredWrapper,
+.realWedWrapper,
+.faqWrapper {
+  padding-top: 40px !important;
+  padding-bottom: 40px !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
 @media (max-width: 600px) {
   .realWedLookbook {
     grid-template-columns: 1fr;
@@ -2075,21 +2345,145 @@ select.modalInput {
   gap: 5px;
 }
 
+@media (max-width: 1299px) {
+  .realWedFourGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .realWedFourGrid > *:nth-child(n + 4) {
+    display: none;
+  }
+}
+
 @media (max-width: 1100px) {
   .realWedFourGrid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
+.realWedMobileDots {
+  display: none;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.realWedMobileDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: none;
+  padding: 0;
+  background-color: #d8cfc9;
+  cursor: pointer;
+  transition: background-color 0.2s ease, width 0.2s ease;
+}
+
+.realWedMobileDotActive {
+  width: 22px;
+  border-radius: 999px;
+  background-color: #f2612d;
+}
+
+.destWrapper,
+.venuesWrapper,
+.servicesWrapper,
+.homeStatsBanner,
+.wTypesWrapper,
+.featuredWrapper,
+.realWedWrapper,
+.faqWrapper {
+  padding-top: 40px !important;
+  padding-bottom: 40px !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
 @media (max-width: 600px) {
   .realWedFourGrid {
-    grid-template-columns: 1fr;
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 16px;
+    padding-bottom: 8px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .realWedFourGrid::-webkit-scrollbar {
+    display: none;
+  }
+  .realWedFourGrid > * {
+    flex: 0 0 100%;
+    scroll-snap-align: start;
+    display: flex !important;
+  }
+  .realWedMobileDots {
+    display: flex;
+  }
+}
+
+.destWrapper,
+.venuesWrapper,
+.servicesWrapper,
+.homeStatsBanner,
+.wTypesWrapper,
+.featuredWrapper,
+.realWedWrapper,
+.faqWrapper {
+  padding-top: 40px !important;
+  padding-bottom: 40px !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+@media (max-width: 600px) {
+  .heroSection,
+  .destWrapper,
+  .venuesWrapper,
+  .servicesWrapper,
+  .homeStatsBanner,
+  .wTypesWrapper,
+  .featuredWrapper,
+  .realWedWrapper,
+  .faqWrapper {
+    padding: 20px 10px !important;
+  }
+
+  .destTabs {
+    display: flex;
+    max-width: 100%;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .destTabBtn {
+    flex: 1;
+    min-width: 0;
+    padding: 10px 12px;
+    text-align: center;
+  }
+
+  .destTitle,
+  .venuesMainTitle,
+  .servicesTitle,
+  .homeStatsTitle,
+  .wTypesTitle,
+  .featuredTitle,
+  .realWedTitle,
+  .faqTitle {
+    display: block;
+    width: 100%;
+    text-align: center !important;
+    margin-left: auto;
+    margin-right: auto;
   }
 }
 
 /* Hero Slider Arrow Controls */
 .heroSliderWrap {
   position: relative;
+  width: 92%;
+  margin: 0 auto;
 }
 
 .heroSliderNav {
@@ -2143,7 +2537,8 @@ select.modalInput {
 }
 
 .faqContainer {
-  max-width: 1460px;
+  width: 92%;
+  max-width: none;
   margin: 0 auto;
 }
 

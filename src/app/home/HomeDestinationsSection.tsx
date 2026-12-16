@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useRef, useState } from "react";
 import styles from "./home.module.css";
 
 interface DestinationCardItem {
@@ -128,8 +128,32 @@ const INTERNATIONAL_DESTINATIONS: DestinationCardItem[] = [
 
 export default function HomeDestinationsSection() {
   const [activeTab, setActiveTab] = useState<"india" | "international">("india");
+  const [activeIdx, setActiveIdx] = useState(0);
+  const gridRef = useRef<HTMLDivElement>(null);
   const items =
     activeTab === "india" ? INDIA_DESTINATIONS : INTERNATIONAL_DESTINATIONS;
+
+  const handleScroll = () => {
+    const el = gridRef.current;
+    if (!el || el.clientWidth === 0) return;
+    const step = el.clientWidth + 16;
+    const idx = Math.round(el.scrollLeft / step);
+    setActiveIdx(Math.min(Math.max(idx, 0), items.length - 1));
+  };
+
+  const scrollToSlide = (idx: number) => {
+    const el = gridRef.current;
+    if (!el) return;
+    const step = el.clientWidth + 16;
+    el.scrollTo({ left: idx * step, behavior: "smooth" });
+    setActiveIdx(idx);
+  };
+
+  const handleTabChange = (tab: "india" | "international") => {
+    setActiveTab(tab);
+    setActiveIdx(0);
+    gridRef.current?.scrollTo({ left: 0, behavior: "smooth" });
+  };
 
   return (
     <section id="destinations" className={styles.destWrapper}>
@@ -146,7 +170,7 @@ export default function HomeDestinationsSection() {
           <div className={styles.destTabs}>
             <button
               type="button"
-              onClick={() => setActiveTab("india")}
+              onClick={() => handleTabChange("india")}
               className={`${styles.destTabBtn} ${
                 activeTab === "india" ? styles.destTabActive : ""
               }`}
@@ -155,7 +179,7 @@ export default function HomeDestinationsSection() {
             </button>
             <button
               type="button"
-              onClick={() => setActiveTab("international")}
+              onClick={() => handleTabChange("international")}
               className={`${styles.destTabBtn} ${
                 activeTab === "international" ? styles.destTabActive : ""
               }`}
@@ -165,7 +189,11 @@ export default function HomeDestinationsSection() {
           </div>
         </div>
 
-        <div className={styles.destGrid}>
+        <div
+          ref={gridRef}
+          onScroll={handleScroll}
+          className={styles.destGrid}
+        >
           {items.map((item) => (
             <a key={item.title} href={item.href} className={styles.destCard}>
               <img
@@ -208,6 +236,22 @@ export default function HomeDestinationsSection() {
             </a>
           ))}
         </div>
+
+        {items.length > 1 && (
+          <div className={styles.realWedMobileDots}>
+            {items.map((_, idx) => (
+              <button
+                key={idx}
+                type="button"
+                aria-label={`Destination ${idx + 1}`}
+                onClick={() => scrollToSlide(idx)}
+                className={`${styles.realWedMobileDot} ${
+                  activeIdx === idx ? styles.realWedMobileDotActive : ""
+                }`}
+              />
+            ))}
+          </div>
+        )}
       </div>
     </section>
   );

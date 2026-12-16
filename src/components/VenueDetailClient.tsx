@@ -977,7 +977,25 @@ export default function VenueDetailClient({ slug, initialVenue }: { slug: string
   const mobileSpaceScrollRef = useRef<HTMLDivElement | null>(null);
 
   const [activeRoomSlide, setActiveRoomSlide] = useState(0);
+  const [canScrollRoomsLeft, setCanScrollRoomsLeft] = useState(false);
+  const [canScrollRoomsRight, setCanScrollRoomsRight] = useState(true);
+  const [hoveredRoomArrow, setHoveredRoomArrow] = useState<"prev" | "next" | null>(null);
   const mobileRoomScrollRef = useRef<HTMLDivElement | null>(null);
+  const desktopRoomScrollRef = useRef<HTMLDivElement | null>(null);
+
+  const updateRoomArrows = () => {
+    const el = desktopRoomScrollRef.current;
+    if (!el) return;
+    setCanScrollRoomsLeft(el.scrollLeft > 2);
+    setCanScrollRoomsRight(el.scrollLeft + el.clientWidth < el.scrollWidth - 2);
+  };
+
+  const scrollDesktopRooms = (dir: "prev" | "next") => {
+    const el = desktopRoomScrollRef.current;
+    if (!el) return;
+    const step = el.clientWidth / 3 + 7;
+    el.scrollBy({ left: dir === "next" ? step : -step, behavior: "smooth" });
+  };
 
   const [activeDiningSlide, setActiveDiningSlide] = useState(0);
   const mobileDiningScrollRef = useRef<HTMLDivElement | null>(null);
@@ -2459,53 +2477,151 @@ export default function VenueDetailClient({ slug, initialVenue }: { slug: string
             Hotel Rooms
           </h2>
 
-          {/* Desktop 2x2 Asymmetrical Grid (>= 768px) */}
-          <div className="d-none d-md-flex row g-4">
-            {displayHotelRooms.map((room: any, idx: number) => (
-              <div key={idx} className={room.colClass}>
-                <div
-                  className="position-relative overflow-hidden shadow-sm w-100"
+          {/* Desktop 3-Card Horizontal Slider (>= 768px) */}
+          <div className="d-none d-md-block position-relative">
+            {displayHotelRooms.length > 3 && (
+              <>
+                <button
+                  type="button"
+                  aria-label="Previous rooms"
+                  disabled={!canScrollRoomsLeft}
+                  onClick={() => scrollDesktopRooms("prev")}
+                  onMouseEnter={() => setHoveredRoomArrow("prev")}
+                  onMouseLeave={() => setHoveredRoomArrow(null)}
                   style={{
-                    height: "280px",
-                    minHeight: "280px",
-                    borderRadius: "12px",
-                    position: "relative",
-                    display: "block",
+                    position: "absolute",
+                    left: "-18px",
+                    top: "50%",
+                    transform: "translateY(-50%)",
+                    zIndex: 3,
+                    width: "40px",
+                    height: "40px",
+                    borderRadius: "50%",
+                    border: !canScrollRoomsLeft
+                      ? "1px solid #e6ddd6"
+                      : hoveredRoomArrow === "prev"
+                        ? "1px solid #f2612d"
+                        : "1px solid #e6ddd6",
+                    backgroundColor: !canScrollRoomsLeft
+                      ? "#f3efec"
+                      : hoveredRoomArrow === "prev"
+                        ? "#f2612d"
+                        : "#ffffff",
+                    color: !canScrollRoomsLeft
+                      ? "#9e958e"
+                      : hoveredRoomArrow === "prev"
+                        ? "#ffffff"
+                        : "#232323",
+                    opacity: !canScrollRoomsLeft ? 0.55 : 1,
+                    boxShadow: "0 4px 14px rgba(0,0,0,0.12)",
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    cursor: !canScrollRoomsLeft ? "not-allowed" : "pointer",
+                    transition: "all 0.2s ease",
                   }}
                 >
-                  {/* Background Image */}
-                  <Image
-                    src={room.image}
-                    alt={room.title}
-                    fill
-                    sizes="(max-width: 768px) 100vw, 50vw"
-                    style={{ objectFit: "cover" }}
-                    className="transition-all"
-                  />
+                  &larr;
+                </button>
+                <button
+                  type="button"
+                  aria-label="Next rooms"
+                  disabled={!canScrollRoomsRight}
+                  onClick={() => scrollDesktopRooms("next")}
+                  onMouseEnter={() => setHoveredRoomArrow("next")}
+                  onMouseLeave={() => setHoveredRoomArrow(null)}
+                  style={{
+                    position: "absolute",
+                    right: "-18px",
+                    top: "50%",
+                    transform: "translateY(-50%)",
+                    zIndex: 3,
+                    width: "40px",
+                    height: "40px",
+                    borderRadius: "50%",
+                    border: !canScrollRoomsRight
+                      ? "1px solid #e6ddd6"
+                      : hoveredRoomArrow === "next"
+                        ? "1px solid #f2612d"
+                        : "1px solid #e6ddd6",
+                    backgroundColor: !canScrollRoomsRight
+                      ? "#f3efec"
+                      : hoveredRoomArrow === "next"
+                        ? "#f2612d"
+                        : "#ffffff",
+                    color: !canScrollRoomsRight
+                      ? "#9e958e"
+                      : hoveredRoomArrow === "next"
+                        ? "#ffffff"
+                        : "#232323",
+                    opacity: !canScrollRoomsRight ? 0.55 : 1,
+                    boxShadow: "0 4px 14px rgba(0,0,0,0.12)",
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    cursor: !canScrollRoomsRight ? "not-allowed" : "pointer",
+                    transition: "all 0.2s ease",
+                  }}
+                >
+                  &rarr;
+                </button>
+              </>
+            )}
 
-                  {/* Bottom Dark Gradient Overlay */}
+            <div
+              ref={desktopRoomScrollRef}
+              onScroll={updateRoomArrows}
+              style={{
+                display: "flex",
+                gap: "20px",
+                overflowX: "auto",
+                scrollSnapType: "x mandatory",
+                scrollbarWidth: "none",
+                paddingBottom: "4px",
+              }}
+            >
+              {displayHotelRooms.map((room: any, idx: number) => (
+                <div
+                  key={idx}
+                  style={{
+                    flex: "0 0 calc(33.333% - 14px)",
+                    scrollSnapAlign: "start",
+                    borderRadius: "16px",
+                    overflow: "hidden",
+                    backgroundColor: "#ffffff",
+                    border: "1px solid #ece5df",
+                    boxShadow: "0 8px 24px rgba(0,0,0,0.06)",
+                  }}
+                >
                   <div
-                    className="position-absolute bottom-0 start-0 w-100 p-4 text-center d-flex align-items-end justify-content-center"
-                    style={{
-                      height: "55%",
-                      background: "linear-gradient(to top, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0) 100%)",
-                    }}
+                    className="position-relative w-100"
+                    style={{ height: "230px", overflow: "hidden" }}
                   >
-                    {/* Title Text (Futura LT, 24px, Weight 400, White) */}
+                    <Image
+                      src={room.image}
+                      alt={room.title}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 33vw"
+                      style={{ objectFit: "cover" }}
+                      className="transition-all"
+                    />
+                  </div>
+                  <div style={{ padding: "16px 18px", textAlign: "center" }}>
                     <h3
-                      className="m-0 text-white"
+                      className="m-0"
                       style={{
-                        fontWeight: 400,
-                        fontSize: "24px",
-                        lineHeight: "23px",
+                        fontWeight: 500,
+                        fontSize: "17px",
+                        lineHeight: "1.35",
+                        color: "#232323",
                       }}
                     >
                       {room.title}
                     </h3>
                   </div>
                 </div>
-              </div>
-            ))}
+              ))}
+            </div>
           </div>
 
           {/* Mobile Hotel Rooms Slider (< 768px) */}

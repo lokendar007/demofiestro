@@ -109,7 +109,8 @@ export default async function Home() {
             </div>
 
             <h1 className={styles.heroTitle}>
-              Crafting Unforgettable{" "}
+              Crafting <br className="d-sm-none" />
+              Unforgettable <br className="d-sm-none" />
               <span className={styles.heroWordSlider}>
                 <span className={styles.heroWordTrack}>
                   <span>Events</span>
@@ -132,9 +133,9 @@ export default async function Home() {
                 Explore Destinations
               </a>
             </div>
-
-            <HomeHeroSlider />
           </div>
+
+          <HomeHeroSlider />
         </section>
 
         {/* 2. Fiestro Destination Section (Experiment) */}

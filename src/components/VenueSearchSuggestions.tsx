@@ -246,6 +246,7 @@ interface VenueSearchSuggestionsProps {
   onSelectCity?: (city: string) => void;
   containerRef?: React.RefObject<HTMLElement | null>;
   className?: string;
+  variant?: "dropdown" | "modal";
   style?: React.CSSProperties;
   city?: string;
   cityVenues?: any[];
@@ -260,6 +261,7 @@ export default function VenueSearchSuggestions({
   onSelectCity,
   containerRef,
   className = "",
+  variant = "dropdown",
   style,
   city,
   cityVenues,
@@ -493,14 +495,78 @@ export default function VenueSearchSuggestions({
   const hasAnyMatches =
     venues.length > 0 || destinations.length > 0 || relatedTerms.length > 0;
 
-  return (
+  const content = (
     <div
       ref={dropdownRef}
-      className={`venue-search-suggestions-dropdown ${className}`}
-      style={style}
+      className={
+        variant === "modal"
+          ? `venue-search-suggestions-modal ${className}`
+          : `venue-search-suggestions-dropdown ${className}`
+      }
+      style={
+        variant === "modal"
+          ? {
+              position: "relative",
+              width: "100%",
+              maxWidth: "640px",
+              maxHeight: "82vh",
+              overflowY: "auto",
+              backgroundColor: "#ffffff",
+              borderRadius: "20px",
+              padding: "20px",
+              boxShadow: "0 24px 60px rgba(0, 0, 0, 0.18)",
+              border: "1px solid #ece5df",
+              ...style,
+            }
+          : style
+      }
       role="listbox"
       aria-label="Search suggestions"
+      onClick={(e) => e.stopPropagation()}
     >
+      {variant === "modal" && (
+        <div
+          style={{
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "space-between",
+            marginBottom: "14px",
+            paddingBottom: "10px",
+            borderBottom: "1px solid #f0e9e4",
+          }}
+        >
+          <span
+            style={{
+              fontWeight: 600,
+              fontSize: "16px",
+              color: "#232323",
+            }}
+          >
+            Search Venues & Destinations
+          </span>
+          <button
+            type="button"
+            onClick={onClose}
+            aria-label="Close search popup"
+            style={{
+              width: "32px",
+              height: "32px",
+              borderRadius: "50%",
+              border: "1px solid #e6ddd6",
+              backgroundColor: "#faf6f3",
+              color: "#232323",
+              fontSize: "18px",
+              lineHeight: 1,
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+              cursor: "pointer",
+            }}
+          >
+            &times;
+          </button>
+        </div>
+      )}
       {/* Top subtle loading indicator */}
       {isLoading && (
         <div className="venue-suggestions-loading-bar">
@@ -994,4 +1060,27 @@ export default function VenueSearchSuggestions({
       )}
     </div>
   );
+
+  if (variant === "modal") {
+    return (
+      <div
+        onClick={onClose}
+        style={{
+          position: "fixed",
+          inset: 0,
+          backgroundColor: "rgba(20, 16, 13, 0.55)",
+          backdropFilter: "blur(4px)",
+          zIndex: 9999,
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          padding: "16px",
+        }}
+      >
+        {content}
+      </div>
+    );
+  }
+
+  return content;
 }

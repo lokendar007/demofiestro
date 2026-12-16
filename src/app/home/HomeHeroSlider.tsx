@@ -7,43 +7,37 @@ const HERO_SLIDES = [
   {
     tag: "KERALA BACKWATERS",
     title: "Serene Backwater & Heritage Weddings",
-    image:
-      "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=900&q=80",
+    image: "/img/hero/kerala-wedding.jpg",
     href: "/venues",
   },
   {
     tag: "SIGNATURE HERITAGE",
     title: "The Royal Rajasthan Collection",
-    image:
-      "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=1200&q=80",
+    image: "/img/hero/rajasthan-wedding.jpg",
     href: "/destination-wedding-in-udaipur",
   },
   {
     tag: "COASTAL LUXURY",
     title: "Sunlit Beachfront Celebrations",
-    image:
-      "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80",
+    image: "/img/hero/goa-wedding.jpg",
     href: "/destination-wedding-planner-in-goa",
   },
   {
     tag: "MOUNTAIN RETREATS",
     title: "Himalayan Palace & Valley Vows",
-    image:
-      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=900&q=80",
+    image: "/img/hero/himalayan-wedding.jpg",
     href: "/destination-wedding-planner-in-rishikesh",
   },
   {
     tag: "CITY OF LAKES",
     title: "Udaipur Waterfront Estates",
-    image:
-      "https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1200&q=80",
+    image: "/img/hero/udaipur-wedding.jpg",
     href: "/destination-wedding-in-udaipur",
   },
   {
     tag: "DESERT FORTS",
     title: "Golden Citadel Celebrations",
-    image:
-      "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=900&q=80",
+    image: "/img/hero/jaisalmer-wedding.jpg",
     href: "/destination-wedding-planner-in-jaisalmer",
   },
 ];
