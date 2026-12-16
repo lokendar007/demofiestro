@@ -1,0 +1,926 @@
+﻿{
+    "id":  29,
+    "uuid":  "0572fd35-1143-4431-803a-4cc6193b18cd",
+    "title":  "Destination Wedding Planner in Goa",
+    "slug":  "destination-wedding-planner-in-goa",
+    "description":  "Destination Wedding Planner in Goa",
+    "seo_title":  "Destination Wedding Planner in Goa",
+    "meta_description":  "Destination Wedding Planner in Goa",
+    "focus_keywords":  [
+                           "Destination Wedding Planner in Goa"
+                       ],
+    "canonical_url":  "Destination Wedding Planner in Goa",
+    "og_title":  "Destination Wedding Planner in Goa",
+    "og_description":  "Destination Wedding Planner in Goa",
+    "og_type":  "website",
+    "og_image":  "Destination Wedding Planner in Goa",
+    "og_url":  "Destination Wedding Planner in Goa",
+    "twitter_card_type":  "summary_large_image",
+    "twitter_title":  "Destination Wedding Planner in Goa",
+    "twitter_description":  "Destination Wedding Planner in Goa",
+    "twitter_image":  "https://fiestro-events.s3.ap-south-1.amazonaws.com/media/blogs/content/1790689379517-royalty-meets-romance-best-we-9733b9.png",
+    "twitter_creator":  "@fiestro_app",
+    "sitemap_include":  true,
+    "sitemap_priority":  0.8,
+    "sitemap_changefreq":  "weekly",
+    "override_url":  false,
+    "public_url":  "https://fiestroevents.com/pages/destination-wedding-planner-in-goa",
+    "is_homepage":  false,
+    "sort_order":  0,
+    "settings":  null,
+    "page_type":  "SERVICE",
+    "status":  "PUBLISHED",
+    "visibility":  "PUBLIC",
+    "template_id":  21,
+    "parent_page_id":  null,
+    "published_version_id":  165,
+    "publish_at":  "2026-09-30T10:50:50.622Z",
+    "unpublish_at":  null,
+    "preview_token":  null,
+    "schema_article":  true,
+    "schema_faq":  false,
+    "schema_breadcrumb":  true,
+    "custom_schema":  {
+                          "@graph":  [
+                                         {
+                                             "url":  "Destination Wedding Planner in Goa",
+                                             "@type":  "BlogPosting",
+                                             "@context":  "https://schema.org",
+                                             "headline":  "Destination Wedding Planner in Goa",
+                                             "inLanguage":  "English",
+                                             "description":  "Destination Wedding Planner in Goa",
+                                             "datePublished":  "2026-09-30"
+                                         },
+                                         {
+                                             "@type":  "BreadcrumbList",
+                                             "@context":  "https://schema.org",
+                                             "itemListElement":  [
+                                                                     {
+                                                                         "item":  "https://fiestroevents.com",
+                                                                         "name":  "Home",
+                                                                         "@type":  "ListItem",
+                                                                         "position":  1
+                                                                     },
+                                                                     {
+                                                                         "item":  "Destination Wedding Planner in Goa",
+                                                                         "name":  "Destination Wedding Planner in Goa",
+                                                                         "@type":  "ListItem",
+                                                                         "position":  2
+                                                                     }
+                                                                 ]
+                                         }
+                                     ],
+                          "@context":  "https://schema.org"
+                      },
+    "created_by":  1,
+    "updated_by":  null,
+    "created_at":  "2026-09-30T10:50:42.952Z",
+    "updated_at":  "2026-09-30T10:50:50.623Z",
+    "deleted_at":  null,
+    "locked_by":  null,
+    "locked_at":  null,
+    "template":  {
+                     "id":  21,
+                     "name":  "Destination Wedding Planning Template",
+                     "slug":  "destination-wedding-template",
+                     "description":  "Destination Wedding Planning Page Template with 16 Modular Sections \u0026 Layout Selectors"
+                 },
+    "faqs":  [
+
+             ],
+    "redirects":  [
+
+                  ],
+    "published_version":  {
+                              "id":  165,
+                              "page_id":  29,
+                              "version_number":  2,
+                              "content_json":  {
+                                                   "sections":  [
+                                                                    {
+                                                                        "id":  "sec-dest_hero-1790765442486-0",
+                                                                        "type":  "dest_hero",
+                                                                        "order":  1,
+                                                                        "settings":  {
+                                                                                         "title":  "Creating Unforgettable Events",
+                                                                                         "subtitle":  "Discover luxury wedding venues, expert planning, décor, hospitality, and end-to-end wedding management—all in one place.",
+                                                                                         "is_active":  true,
+                                                                                         "colored_text":  "Events",
+                                                                                         "cta_btn_link":  "#inquiry-form",
+                                                                                         "cta_btn_text":  "Plan My Event"
+                                                                                     },
+                                                                        "sourceType":  "STATIC"
+                                                                    },
+                                                                    {
+                                                                        "id":  "sec-dest_why_choose-1790765442486-1",
+                                                                        "type":  "dest_why_choose",
+                                                                        "order":  2,
+                                                                        "settings":  {
+                                                                                         "title":  "Why Choose Jaipur for a Destination Wedding?",
+                                                                                         "features":  [
+                                                                                                          "@{image=/img/delhi-gate.png; title=Royal Palace Weddings; description=Host grand celebrations across iconic heritage palaces, majestic fort vistas, and royal courtyards.}",
+                                                                                                          "@{image=/img/jaisalmer-killa.png; title=Luxury Heritage Hotels; description=World-class 5-star hospitality, palatial suites, and impeccable guest comfort for destination guests.}",
+                                                                                                          "@{image=/img/wedding-gallery-2.png; title=Rich Rajasthani Culture; description=Authentic royal cuisine, folk music, shehnai recitals, and traditional welcoming ceremonies.}",
+                                                                                                          "@{image=/img/fiestro-destination-5.png; title=Easy Airport Connectivity; description=Direct flight connectivity from major domestic and international hubs for smooth travel.}"
+                                                                                                      ],
+                                                                                         "subtitle":  "Known as the Pink City, Jaipur is one of India\u0027s most sought-after wedding destinations. With majestic palaces, luxury hotels, vibrant culture, and excellent connectivity, Jaipur offers the perfect blend of royal charm and modern hospitality for unforgettable wedding celebrations.",
+                                                                                         "is_active":  true,
+                                                                                         "side_image":  "/img/delhi-gate.png",
+                                                                                         "layout_style":  "badges_with_cutout"
+                                                                                     },
+                                                                        "sourceType":  "STATIC"
+                                                                    },
+                                                                    {
+                                                                        "id":  "sec-dest_sub_destinations_tabs-1790765442486-2",
+                                                                        "type":  "dest_sub_destinations_tabs",
+                                                                        "order":  3,
+                                                                        "settings":  {
+                                                                                         "tabs":  [
+                                                                                                      "@{link=/destinations/dubai; image=/img/delhi-gate.png; title=Why Choose Dubai?; tabName=Dubai; description=Dubai is one of the world\u0027s most prestigious destination wedding locations, renowned for its unmatched luxury, iconic skyline, and exceptional hospitality. Whether you envision a romantic beachfront ceremony, a glamorous celebration in a five-star resort, or an elegant reception overlooking the city\u0027s breathtaking skyline, Dubai offers venues for every wedding style.}",
+                                                                                                      "@{link=/destinations/abu-dhabi; image=/img/fiestro-destination-5.png; title=Why Choose Abu Dhabi?; tabName=Abu Dhabi; description=Abu Dhabi combines cultural richness with lavish modern resorts, offering private island venues, grand ballrooms, and serene desert palaces.}",
+                                                                                                      "@{link=/destinations/ras-al-khaimah; image=/img/beach-img.png; title=Why Choose Ras Al Khaimah?; tabName=Ras Al Khaimah; description=Ras Al Khaimah offers picturesque coastal views, pristine beachfront luxury, and dramatic mountain backdrops perfect for romantic weddings.}"
+                                                                                                  ],
+                                                                                         "title":  "Discover the Perfect Wedding Destination In UAE",
+                                                                                         "subtitle":  "Explore world-renowned destinations offering unmatched luxury, iconic skylines, and pristine shorelines for your royal destination wedding.",
+                                                                                         "is_active":  false
+                                                                                     },
+                                                                        "sourceType":  "STATIC"
+                                                                    },
+                                                                    {
+                                                                        "id":  "sec-dest_how_to_reach-1790765442486-3",
+                                                                        "type":  "dest_how_to_reach",
+                                                                        "order":  4,
+                                                                        "settings":  {
+                                                                                         "cards":  [
+                                                                                                       "@{icon=bi-airplane; image=/img/fiestro-destination-5.png; title=By Air - Fast \u0026 Convenient Travel; subtitle=Direct Flights; description=Jaipur International Airport connects the city with major destinations including Delhi, Mumbai, Bengaluru, Hyderabad, Kolkata, and Chennai. Multiple daily flights operated by leading airlines make air travel the most convenient option for wedding guests, especially those traveling from distant cities.}",
+                                                                                                       "@{icon=bi-train-front; image=/img/wedding-gallery-1.png; title=By Train - Scenic \u0026 Smooth Rail Network; subtitle=Superfast Express Trains; description=Jaipur Junction is a major railway hub with frequent Vande Bharat, Shatabdi, and Superfast express trains connecting comfortably across India.}",
+                                                                                                       "@{icon=bi-bus-front; image=/img/wedding-gallery-2.png; title=By Road - Smooth Expressways \u0026 Luxury Coaches; subtitle=Delhi-Mumbai Expressway; description=Well-connected via state-of-the-art national expressways, private chauffeured luxury cabs, and sleeper buses make road journeys enjoyable.}"
+                                                                                                   ],
+                                                                                         "title":  "How to Reach Jaipur for Your Wedding",
+                                                                                         "subtitle":  "One of the biggest advantages of planning a destination wedding in Jaipur is its excellent connectivity. The city is easily accessible by air, rail, and road, allowing guests from across India and abroad to travel comfortably.",
+                                                                                         "is_active":  true,
+                                                                                         "side_image":  "/img/jaisalmer-killa.png",
+                                                                                         "layout_style":  "card_slider_with_cutout",
+                                                                                         "image_position":  "left"
+                                                                                     },
+                                                                        "sourceType":  "STATIC"
+                                                                    },
+                                                                    {
+                                                                        "id":  "sec-dest_travel_guide-1790765442486-4",
+                                                                        "type":  "dest_travel_guide",
+                                                                        "order":  5,
+                                                                        "settings":  {
+                                                                                         "title":  "Getting to the United Arab Emirates",
+                                                                                         "subtitle":  "Traveling is simple and convenient, thanks to world-class aviation networks and modern infrastructure.",
+                                                                                         "is_active":  false,
+                                                                                         "badge_image":  "/img/fiestro-destination-5.png",
+                                                                                         "guide_title":  "Travel Guide to UAE",
+                                                                                         "badge_position":  "right",
+                                                                                         "guide_description":  "Dubai is one of the world\u0027s most prestigious destination wedding locations, renowned for its unmatched luxury, iconic skyline, and exceptional hospitality. With year-round sunshine, world-class hotels, seamless international connectivity, and premium wedding services, couples and guests enjoy a flawless celebration from start to finish."
+                                                                                     },
+                                                                        "sourceType":  "STATIC"
+                                                                    },
+                                                                    {
+                                                                        "id":  "sec-dest_venues_carousel-1790765442486-5",
+                                                                        "type":  "dest_venues_carousel",
+                                                                        "order":  6,
+                                                                        "settings":  {
+                                                                                         "title":  "Best Wedding Venues in Jaipur",
+                                                                                         "venues":  [
+                                                                                                        "@{image=/img/fiestro-destination-5.png; title=Rambagh Palace, Jaipur; rating=4.9; linkUrl=/venues/rambagh-palace-jaipur; description=Palaces, rich heritage, and luxury hospitality make Jaipur a dream destination.; rooms_count=100+; capacity_text=2500}",
+                                                                                                        "@{image=/img/delhi-gate.png; title=Jai Mahal Palace, Jaipur; rating=4.8; linkUrl=/venues/jai-mahal-palace-jaipur; description=Sprawling Mughal gardens and majestic heritage architecture in the heart of Jaipur.; rooms_count=100+; capacity_text=2500}",
+                                                                                                        "@{image=/img/jaisalmer-killa.png; title=Fairmont, Jaipur; rating=4.8; linkUrl=/venues/fairmont-jaipur; description=Grand banquet halls and luxurious suites inspired by royal Mughal and Rajput architecture.; rooms_count=240+; capacity_text=2000}",
+                                                                                                        "@{image=/img/wedding-gallery-1.png; title=The Oberoi Rajvilas, Jaipur; rating=4.9; linkUrl=/venues/the-oberoi-rajvilas-jaipur; description=Luxury villas and private courtyards surrounded by lush greenery and historic temples.; rooms_count=70+; capacity_text=1500}"
+                                                                                                    ],
+                                                                                         "is_active":  true,
+                                                                                         "source_mode":  "manual"
+                                                                                     },
+                                                                        "sourceType":  "STATIC"
+                                                                    },
+                                                                    {
+                                                                        "id":  "sec-dest_decor_ideas-1790765442486-6",
+                                                                        "type":  "dest_decor_ideas",
+                                                                        "order":  7,
+                                                                        "settings":  {
+                                                                                         "title":  "Royal Wedding Décor Ideas in Jaipur",
+                                                                                         "images":  [
+                                                                                                        "@{image=/img/wedding-gallery-1.png; title=Bridal Portrait; description=}",
+                                                                                                        "@{image=/img/wedding-gallery-2.png; title=Haldi \u0026 Pre-wedding; description=}",
+                                                                                                        "@{image=/img/wedding-gallery-3.png; title=Couple Reception; description=}"
+                                                                                                    ],
+                                                                                         "themes":  [
+                                                                                                        "@{title=Royal Palace Theme; description=Inspired by Jaipur\u0027s majestic forts and palaces, this décor style features grand chandeliers, golden accents, candlelit pathways, ornate seating, and luxurious drapery. Perfect for couples dreaming of a royal wedding surrounded by timeless grandeur and heritage charm.}",
+                                                                                                        "@{title=Floral Luxury Theme; description=Cascading floral mandaps, fragrant rose chandeliers, suspended carnations, and vibrant pastel botanical installations creating an enchanting garden atmosphere.}",
+                                                                                                        "@{title=Traditional Rajasthani Theme; description=Authentic marigold setups, block-print royal canopies, brass lanterns, mirror work cushions, and traditional jharokha backdrops.}",
+                                                                                                        "@{title=Modern Luxury Theme; description=Sleek geometric backdrops, crystal mirror walkways, contemporary LED ambient mood lighting, and minimalist luxury aesthetics.}"
+                                                                                                    ],
+                                                                                         "subtitle":  "Jaipur provides the perfect canvas for extraordinary wedding décor. From regal palace settings and grand floral installations to contemporary luxury designs, every celebration can be tailored to reflect your unique style.",
+                                                                                         "is_active":  true,
+                                                                                         "view_all_link":  "/services"
+                                                                                     },
+                                                                        "sourceType":  "STATIC"
+                                                                    },
+                                                                    {
+                                                                        "id":  "sec-dest_weather-1790765442486-7",
+                                                                        "type":  "dest_weather",
+                                                                        "order":  8,
+                                                                        "settings":  {
+                                                                                         "title":  "Weather in Jaipur for Weddings",
+                                                                                         "seasons":  [
+                                                                                                         "@{tags=System.Object[]; title=Winter Wedding Season; seasonName=Winter Season; description=Winter is the most popular season for destination weddings in Jaipur. Pleasant temperatures, clear skies, and comfortable evenings create the perfect setting for outdoor ceremonies, palace weddings, and grand receptions. The season also offers ideal conditions for wedding photography, guest experiences, and multi-day celebrations.}",
+                                                                                                         "@{tags=System.Object[]; title=Spring Wedding Season; seasonName=Spring Season; description=Spring brings blooming floral gardens, moderate sunny days, and breezy romantic evenings perfect for courtyard pheras and pool parties.}",
+                                                                                                         "@{tags=System.Object[]; title=Monsoon Wedding Season; seasonName=Monsoon Season; description=Lush greenery transforms the surrounding Aravalli hills, creating breathtaking dramatic backdrops for intimate indoor palace weddings.}",
+                                                                                                         "@{tags=System.Object[]; title=Summer Wedding Season; seasonName=Summer Season; description=Ideal for indoor air-conditioned palatial ballrooms, night-time star-lit celebrations, and luxurious resort staycations.}"
+                                                                                                     ],
+                                                                                         "is_active":  true
+                                                                                     },
+                                                                        "sourceType":  "STATIC"
+                                                                    },
+                                                                    {
+                                                                        "id":  "sec-dest_suggested_venues-1790765442486-8",
+                                                                        "type":  "dest_suggested_venues",
+                                                                        "order":  9,
+                                                                        "settings":  {
+                                                                                         "title":  "Suggested Venues",
+                                                                                         "venues":  [
+                                                                                                        "@{image=/img/delhi-gate.png; title=Pushkar Heritage Resort; rating=4; linkUrl=/venues; description=Palaces, rich heritage, and luxury hospitality make Jaipur a dream destination.; rooms_count=100+; capacity_text=2500}",
+                                                                                                        "@{image=/img/delhi-gate.png; title=The Lalit, New Delhi; rating=4; linkUrl=/venues; description=Palaces, rich heritage, and luxury hospitality make Jaipur a dream destination.; rooms_count=100+; capacity_text=2500}",
+                                                                                                        "@{image=/img/jaisalmer-killa.png; title=Suryagarh, Jaisalmer; rating=4; linkUrl=/venues; description=Palaces, rich heritage, and luxury hospitality make Jaipur a dream destination.; rooms_count=100+; capacity_text=2500}",
+                                                                                                        "@{image=/img/fiestro-destination-5.png; title=Ananta Spa \u0026 Resort, Pushkar; rating=4; linkUrl=/venues; description=Palaces, rich heritage, and luxury hospitality make Jaipur a dream destination.; rooms_count=100+; capacity_text=2500}"
+                                                                                                    ],
+                                                                                         "is_active":  true,
+                                                                                         "source_mode":  "manual"
+                                                                                     },
+                                                                        "sourceType":  "STATIC"
+                                                                    },
+                                                                    {
+                                                                        "id":  "sec-dest_shopping-1790765442486-9",
+                                                                        "type":  "dest_shopping",
+                                                                        "order":  10,
+                                                                        "settings":  {
+                                                                                         "items":  [
+                                                                                                       "@{image=/img/wedding-gallery-1.png; title=Jewelry Shopping; linkUrl=/shopping; locationTag=Johari Bazaar}",
+                                                                                                       "@{image=/img/wedding-gallery-2.png; title=Wedding Accessories; linkUrl=/shopping; locationTag=Bapu Bazaar}",
+                                                                                                       "@{image=/img/wedding-gallery-3.png; title=Traditional Items; linkUrl=/shopping; locationTag=Tripolia Bazaar}",
+                                                                                                       "@{image=/img/wedding-gallery-1.png; title=Footwear \u0026 Gifts; linkUrl=/shopping; locationTag=Nehru Bazaar}"
+                                                                                                   ],
+                                                                                         "title":  "Wedding Shopping in Jaipur",
+                                                                                         "subtitle":  "From bridal jewellery and designer lehengas to handcrafted wedding favors, Jaipur offers endless shopping opportunities for couples and guests.",
+                                                                                         "is_active":  true
+                                                                                     },
+                                                                        "sourceType":  "STATIC"
+                                                                    },
+                                                                    {
+                                                                        "id":  "sec-dest_types_of_wedding-1790765442486-10",
+                                                                        "type":  "dest_types_of_wedding",
+                                                                        "order":  11,
+                                                                        "settings":  {
+                                                                                         "title":  "Types Of Wedding",
+                                                                                         "subtitle":  "Discover different types of weddings across India and worldwide, including destination weddings, palace weddings, beach weddings, mountain weddings, heritage weddings, and intimate celebrations tailored to every couple\u0027s dream.",
+                                                                                         "is_active":  true,
+                                                                                         "wedding_types":  [
+                                                                                                               "@{image=/img/delhi-gate.png; title=Delhi; linkUrl=/types-of-wedding; description=Palaces, rich heritage, and luxury hospitality make Jaipur a dream destination.}",
+                                                                                                               "@{image=/img/jaisalmer-killa.png; title=Jaisalmer, Rajasthan; linkUrl=/types-of-wedding; description=Palaces, rich heritage, and luxury hospitality make Jaipur a dream destination.}",
+                                                                                                               "@{image=/img/fiestro-destination-5.png; title=Pushkar, Rajasthan; linkUrl=/types-of-wedding; description=Palaces, rich heritage, and luxury hospitality make Jaipur a dream destination.}"
+                                                                                                           ]
+                                                                                     },
+                                                                        "sourceType":  "STATIC"
+                                                                    },
+                                                                    {
+                                                                        "id":  "sec-dest_places_to_visit-1790765442486-11",
+                                                                        "type":  "dest_places_to_visit",
+                                                                        "order":  12,
+                                                                        "settings":  {
+                                                                                         "title":  "Places to Visit in Jaipur During Your Wedding",
+                                                                                         "places":  [
+                                                                                                        "@{image=/img/wedding-gallery-1.png; title=Nahargarh Fort; linkUrl=/attractions/nahargarh-fort; description=Perched high on the Aravalli hills, Nahargarh Fort offers sweeping sunset views of the entire Pink City skyline.}",
+                                                                                                        "@{image=/img/wedding-gallery-2.png; title=Amber Fort; linkUrl=/attractions/amber-fort; description=Experience the grandeur of Rajasthan at Amber Fort, known for its majestic architecture, royal courtyards, and stunning hilltop views. A must-visit landmark for guests exploring Jaipur\u0027s rich heritage.}",
+                                                                                                        "@{image=/img/wedding-gallery-3.png; title=Jal Mahal; linkUrl=/attractions/jal-mahal; description=Floating gracefully on the tranquil waters of Man Sagar Lake, Jal Mahal is an architectural marvel surrounded by serene hills.}"
+                                                                                                    ],
+                                                                                         "is_active":  true
+                                                                                     },
+                                                                        "sourceType":  "STATIC"
+                                                                    },
+                                                                    {
+                                                                        "id":  "sec-dest_reviews-1790765442486-12",
+                                                                        "type":  "dest_reviews",
+                                                                        "order":  13,
+                                                                        "settings":  {
+                                                                                         "title":  "Reviews That Speak Our Work",
+                                                                                         "reviews":  [
+                                                                                                         "@{image=/img/fiestro-destination-5.png; title=Rohit \u0026 Bhavya; rating=4; subtitle=Destination Wedding · Jaipur; description=From our very first meeting to the final farewell, everything was handled flawlessly. The team understood our vision perfectly and made every ceremony feel magical. We actually got to enjoy our own wedding without worrying about a single detail.}",
+                                                                                                         "@{image=/img/delhi-gate.png; title=Aman \u0026 Sneha; rating=4; subtitle=Destination Wedding · Udaipur; description=From our very first meeting to the final farewell, everything was handled flawlessly. The team understood our vision perfectly and made every ceremony feel magical. We actually got to enjoy our own wedding without worrying about a single detail.}",
+                                                                                                         "@{image=/img/jaisalmer-killa.png; title=Karan \u0026 Pooja; rating=4; subtitle=Destination Wedding · Goa; description=From our very first meeting to the final farewell, everything was handled flawlessly. The team understood our vision perfectly and made every ceremony feel magical. We actually got to enjoy our own wedding without worrying about a single detail.}",
+                                                                                                         "@{image=/img/wedding-gallery-2.png; title=Vikas \u0026 Ritu; rating=4; subtitle=Destination Wedding · Jaisalmer; description=From our very first meeting to the final farewell, everything was handled flawlessly. The team understood our vision perfectly and made every ceremony feel magical. We actually got to enjoy our own wedding without worrying about a single detail.}"
+                                                                                                     ],
+                                                                                         "is_active":  false
+                                                                                     },
+                                                                        "sourceType":  "STATIC"
+                                                                    },
+                                                                    {
+                                                                        "id":  "sec-dest_why_choose_fiestro-1790765442486-13",
+                                                                        "type":  "dest_why_choose_fiestro",
+                                                                        "order":  14,
+                                                                        "settings":  {
+                                                                                         "title":  "Why Choose Fiestro for Your Wedding Planning?",
+                                                                                         "features":  [
+                                                                                                          "@{image=/img/delhi-gate.png; title=End-to-End Wedding Planning; description=From venue selection and guest management to décor, entertainment, hospitality, and logistics, we manage every aspect of your wedding journey, ensuring a seamless celebration.}",
+                                                                                                          "@{image=/img/jaisalmer-killa.png; title=Venue Selection \u0026 Booking; description=Helping you discover and secure the perfect royal palace, luxury heritage resort, or grand banquet hall in Jaipur tailored to your style and guest list.}",
+                                                                                                          "@{image=/img/wedding-gallery-2.png; title=Customized Decor \u0026 Design; description=Transforming venues with extraordinary floral setups, royal palace themes, intricate drapery, and contemporary aesthetic lighting for magical celebrations.}",
+                                                                                                          "@{image=/img/wedding-gallery-3.png; title=Guest Hospitality \u0026 Logistics; description=Managing airport transfers, hotel check-ins, welcome hampers, and personalized guest assistance to ensure your guests experience royal warmth.}"
+                                                                                                      ],
+                                                                                         "subtitle":  "Planning a destination wedding requires expertise, creativity, and flawless execution. At Fiestro Events, we specialize in creating unforgettable wedding experiences at India\u0027s most stunning destinations. From royal palaces and luxury resorts to beachfront venues and mountain retreats, our team handles every detail with precision and care.",
+                                                                                         "is_active":  true
+                                                                                     },
+                                                                        "sourceType":  "STATIC"
+                                                                    },
+                                                                    {
+                                                                        "id":  "sec-dest_faqs-1790765442486-14",
+                                                                        "type":  "dest_faqs",
+                                                                        "order":  15,
+                                                                        "settings":  {
+                                                                                         "faqs":  [
+                                                                                                      "@{answer=An event planner manages every aspect of an event, including venue selection, décor, catering, entertainment, guest management, logistics, and on-site coordination to ensure a seamless experience.; question=What does an event planner do?}",
+                                                                                                      "@{answer=Yes! While we specialize in Rajasthan destinations like Jaipur, Udaipur, and Jodhpur, we also organize destination weddings across Goa, Kerala, Delhi NCR, Mussoorie, Jim Corbett, and international destinations like UAE, Thailand, Vietnam, and Indonesia.; question=Do you plan destination weddings outside Rajasthan?}",
+                                                                                                      "@{answer=Our services include venue selection, customized themes and decor, catering curation, photography \u0026 cinematography, guest hospitality \u0026 logistics, entertainment \u0026 celebrity management, and complete day-of wedding coordination.; question=What services are included in wedding planning?}",
+                                                                                                      "@{answer=Absolutely. We tailor every wedding package to align with your vision and budget, offering cost optimization without compromising on quality or elegance.; question=Can you work within our specific budget?}",
+                                                                                                      "@{answer=We recommend booking 6 to 12 months in advance, especially for peak wedding seasons and royal heritage venues, to ensure venue availability and seamless planning.; question=How far in advance should we hire an event planner?}",
+                                                                                                      "@{answer=Simply reach out via our contact form, WhatsApp, or phone. Our team will schedule an initial consultation to understand your requirements, vision, guest count, and preferred dates.; question=How do we get started with Fiestro Events?}"
+                                                                                                  ],
+                                                                                         "title":  "Frequently Asked Questions",
+                                                                                         "is_active":  true
+                                                                                     },
+                                                                        "sourceType":  "STATIC"
+                                                                    },
+                                                                    {
+                                                                        "id":  "sec-dest_seo_footer-1790765442486-15",
+                                                                        "type":  "dest_seo_footer",
+                                                                        "order":  16,
+                                                                        "settings":  {
+                                                                                         "title":  "About Fiestro Events Destination Wedding Planning",
+                                                                                         "content":  "At Fiestro Events, we understand that a wedding is more than just a ceremony—it is a once-in-a-lifetime celebration filled with emotions, traditions, and unforgettable memories. As one of India\u0027s trusted destination wedding planners, we specialize in designing and executing extraordinary weddings that reflect your personality, style, and vision. Whether you dream of a royal palace wedding in Rajasthan, a serene beach wedding in Goa, a luxurious resort celebration in Kerala, or an elegant international destination wedding, our team is dedicated to turning your dream into reality.\n\nWith years of experience in wedding planning and event management, Fiestro Events offers comprehensive solutions that cover every aspect of your celebration. From venue selection and wedding theme conceptualization to décor design, hospitality management, entertainment, catering coordination, logistics, and guest experiences, we ensure every detail is handled with precision and professionalism. Our goal is to create a seamless planning journey, allowing you to enjoy every moment without the stress of managing countless arrangements.\n\nWhat sets Fiestro Events apart is our commitment to personalization. We believe that no two weddings should be the same. Every couple has a unique story, and we strive to bring that story to life through thoughtfully curated experiences, customized décor concepts, cultural elements, and memorable celebrations. Whether you are planning an intimate wedding with close family or a grand multi-day destination wedding with hundreds of guests, we tailor every detail to match your expectations and budget.\n\nOur extensive network of luxury hotels, heritage palaces, beach resorts, decorators, entertainers, photographers, and hospitality partners enables us to deliver exceptional experiences across some of the most sought-after wedding destinations. From welcome celebrations and pre-wedding functions to the wedding ceremony and reception, we ensure flawless execution at every stage.\n\nAt Fiestro Events, we don\u0027t just plan weddings—we create experiences that leave lasting impressions on couples, families, and guests alike. With creativity, dedication, and meticulous attention to detail, we transform beautiful destinations into magical wedding celebrations. Whether you are looking for a luxury destination wedding, a royal wedding, a beach wedding, or a customized themed celebration, our team is here to make your special day truly extraordinary and unforgettable.",
+                                                                                         "is_active":  true
+                                                                                     },
+                                                                        "sourceType":  "STATIC"
+                                                                    }
+                                                                ]
+                                               },
+                              "rendered_html":  null,
+                              "commit_notes":  "Published Live Version",
+                              "version_type":  "PUBLISH",
+                              "is_published":  true,
+                              "created_by":  1,
+                              "created_at":  "2026-09-30T10:50:50.610Z",
+                              "updated_at":  "2026-09-30T10:50:50.610Z",
+                              "deleted_at":  null
+                          },
+    "createdBy":  {
+                      "first_name":  "Sajjan",
+                      "last_name":  "Gill"
+                  },
+    "updatedBy":  null,
+    "sections":  {
+
+                 },
+    "content_json":  {
+                         "sections":  [
+                                          {
+                                              "id":  "sec-dest_hero-1790765442486-0",
+                                              "type":  "dest_hero",
+                                              "order":  1,
+                                              "settings":  {
+                                                               "title":  "Creating Unforgettable Events",
+                                                               "subtitle":  "Discover luxury wedding venues, expert planning, décor, hospitality, and end-to-end wedding management—all in one place.",
+                                                               "is_active":  true,
+                                                               "colored_text":  "Events",
+                                                               "cta_btn_link":  "#inquiry-form",
+                                                               "cta_btn_text":  "Plan My Event"
+                                                           },
+                                              "sourceType":  "STATIC"
+                                          },
+                                          {
+                                              "id":  "sec-dest_why_choose-1790765442486-1",
+                                              "type":  "dest_why_choose",
+                                              "order":  2,
+                                              "settings":  {
+                                                               "title":  "Why Choose Jaipur for a Destination Wedding?",
+                                                               "features":  [
+                                                                                {
+                                                                                    "image":  "/img/delhi-gate.png",
+                                                                                    "title":  "Royal Palace Weddings",
+                                                                                    "description":  "Host grand celebrations across iconic heritage palaces, majestic fort vistas, and royal courtyards."
+                                                                                },
+                                                                                {
+                                                                                    "image":  "/img/jaisalmer-killa.png",
+                                                                                    "title":  "Luxury Heritage Hotels",
+                                                                                    "description":  "World-class 5-star hospitality, palatial suites, and impeccable guest comfort for destination guests."
+                                                                                },
+                                                                                {
+                                                                                    "image":  "/img/wedding-gallery-2.png",
+                                                                                    "title":  "Rich Rajasthani Culture",
+                                                                                    "description":  "Authentic royal cuisine, folk music, shehnai recitals, and traditional welcoming ceremonies."
+                                                                                },
+                                                                                {
+                                                                                    "image":  "/img/fiestro-destination-5.png",
+                                                                                    "title":  "Easy Airport Connectivity",
+                                                                                    "description":  "Direct flight connectivity from major domestic and international hubs for smooth travel."
+                                                                                }
+                                                                            ],
+                                                               "subtitle":  "Known as the Pink City, Jaipur is one of India\u0027s most sought-after wedding destinations. With majestic palaces, luxury hotels, vibrant culture, and excellent connectivity, Jaipur offers the perfect blend of royal charm and modern hospitality for unforgettable wedding celebrations.",
+                                                               "is_active":  true,
+                                                               "side_image":  "/img/delhi-gate.png",
+                                                               "layout_style":  "badges_with_cutout"
+                                                           },
+                                              "sourceType":  "STATIC"
+                                          },
+                                          {
+                                              "id":  "sec-dest_sub_destinations_tabs-1790765442486-2",
+                                              "type":  "dest_sub_destinations_tabs",
+                                              "order":  3,
+                                              "settings":  {
+                                                               "tabs":  [
+                                                                            {
+                                                                                "link":  "/destinations/dubai",
+                                                                                "image":  "/img/delhi-gate.png",
+                                                                                "title":  "Why Choose Dubai?",
+                                                                                "tabName":  "Dubai",
+                                                                                "description":  "Dubai is one of the world\u0027s most prestigious destination wedding locations, renowned for its unmatched luxury, iconic skyline, and exceptional hospitality. Whether you envision a romantic beachfront ceremony, a glamorous celebration in a five-star resort, or an elegant reception overlooking the city\u0027s breathtaking skyline, Dubai offers venues for every wedding style."
+                                                                            },
+                                                                            {
+                                                                                "link":  "/destinations/abu-dhabi",
+                                                                                "image":  "/img/fiestro-destination-5.png",
+                                                                                "title":  "Why Choose Abu Dhabi?",
+                                                                                "tabName":  "Abu Dhabi",
+                                                                                "description":  "Abu Dhabi combines cultural richness with lavish modern resorts, offering private island venues, grand ballrooms, and serene desert palaces."
+                                                                            },
+                                                                            {
+                                                                                "link":  "/destinations/ras-al-khaimah",
+                                                                                "image":  "/img/beach-img.png",
+                                                                                "title":  "Why Choose Ras Al Khaimah?",
+                                                                                "tabName":  "Ras Al Khaimah",
+                                                                                "description":  "Ras Al Khaimah offers picturesque coastal views, pristine beachfront luxury, and dramatic mountain backdrops perfect for romantic weddings."
+                                                                            }
+                                                                        ],
+                                                               "title":  "Discover the Perfect Wedding Destination In UAE",
+                                                               "subtitle":  "Explore world-renowned destinations offering unmatched luxury, iconic skylines, and pristine shorelines for your royal destination wedding.",
+                                                               "is_active":  false
+                                                           },
+                                              "sourceType":  "STATIC"
+                                          },
+                                          {
+                                              "id":  "sec-dest_how_to_reach-1790765442486-3",
+                                              "type":  "dest_how_to_reach",
+                                              "order":  4,
+                                              "settings":  {
+                                                               "cards":  [
+                                                                             {
+                                                                                 "icon":  "bi-airplane",
+                                                                                 "image":  "/img/fiestro-destination-5.png",
+                                                                                 "title":  "By Air - Fast \u0026 Convenient Travel",
+                                                                                 "subtitle":  "Direct Flights",
+                                                                                 "description":  "Jaipur International Airport connects the city with major destinations including Delhi, Mumbai, Bengaluru, Hyderabad, Kolkata, and Chennai. Multiple daily flights operated by leading airlines make air travel the most convenient option for wedding guests, especially those traveling from distant cities."
+                                                                             },
+                                                                             {
+                                                                                 "icon":  "bi-train-front",
+                                                                                 "image":  "/img/wedding-gallery-1.png",
+                                                                                 "title":  "By Train - Scenic \u0026 Smooth Rail Network",
+                                                                                 "subtitle":  "Superfast Express Trains",
+                                                                                 "description":  "Jaipur Junction is a major railway hub with frequent Vande Bharat, Shatabdi, and Superfast express trains connecting comfortably across India."
+                                                                             },
+                                                                             {
+                                                                                 "icon":  "bi-bus-front",
+                                                                                 "image":  "/img/wedding-gallery-2.png",
+                                                                                 "title":  "By Road - Smooth Expressways \u0026 Luxury Coaches",
+                                                                                 "subtitle":  "Delhi-Mumbai Expressway",
+                                                                                 "description":  "Well-connected via state-of-the-art national expressways, private chauffeured luxury cabs, and sleeper buses make road journeys enjoyable."
+                                                                             }
+                                                                         ],
+                                                               "title":  "How to Reach Jaipur for Your Wedding",
+                                                               "subtitle":  "One of the biggest advantages of planning a destination wedding in Jaipur is its excellent connectivity. The city is easily accessible by air, rail, and road, allowing guests from across India and abroad to travel comfortably.",
+                                                               "is_active":  true,
+                                                               "side_image":  "/img/jaisalmer-killa.png",
+                                                               "layout_style":  "card_slider_with_cutout",
+                                                               "image_position":  "left"
+                                                           },
+                                              "sourceType":  "STATIC"
+                                          },
+                                          {
+                                              "id":  "sec-dest_travel_guide-1790765442486-4",
+                                              "type":  "dest_travel_guide",
+                                              "order":  5,
+                                              "settings":  {
+                                                               "title":  "Getting to the United Arab Emirates",
+                                                               "subtitle":  "Traveling is simple and convenient, thanks to world-class aviation networks and modern infrastructure.",
+                                                               "is_active":  false,
+                                                               "badge_image":  "/img/fiestro-destination-5.png",
+                                                               "guide_title":  "Travel Guide to UAE",
+                                                               "badge_position":  "right",
+                                                               "guide_description":  "Dubai is one of the world\u0027s most prestigious destination wedding locations, renowned for its unmatched luxury, iconic skyline, and exceptional hospitality. With year-round sunshine, world-class hotels, seamless international connectivity, and premium wedding services, couples and guests enjoy a flawless celebration from start to finish."
+                                                           },
+                                              "sourceType":  "STATIC"
+                                          },
+                                          {
+                                              "id":  "sec-dest_venues_carousel-1790765442486-5",
+                                              "type":  "dest_venues_carousel",
+                                              "order":  6,
+                                              "settings":  {
+                                                               "title":  "Best Wedding Venues in Jaipur",
+                                                               "venues":  [
+                                                                              {
+                                                                                  "image":  "/img/fiestro-destination-5.png",
+                                                                                  "title":  "Rambagh Palace, Jaipur",
+                                                                                  "rating":  4.9,
+                                                                                  "linkUrl":  "/venues/rambagh-palace-jaipur",
+                                                                                  "description":  "Palaces, rich heritage, and luxury hospitality make Jaipur a dream destination.",
+                                                                                  "rooms_count":  "100+",
+                                                                                  "capacity_text":  "2500"
+                                                                              },
+                                                                              {
+                                                                                  "image":  "/img/delhi-gate.png",
+                                                                                  "title":  "Jai Mahal Palace, Jaipur",
+                                                                                  "rating":  4.8,
+                                                                                  "linkUrl":  "/venues/jai-mahal-palace-jaipur",
+                                                                                  "description":  "Sprawling Mughal gardens and majestic heritage architecture in the heart of Jaipur.",
+                                                                                  "rooms_count":  "100+",
+                                                                                  "capacity_text":  "2500"
+                                                                              },
+                                                                              {
+                                                                                  "image":  "/img/jaisalmer-killa.png",
+                                                                                  "title":  "Fairmont, Jaipur",
+                                                                                  "rating":  4.8,
+                                                                                  "linkUrl":  "/venues/fairmont-jaipur",
+                                                                                  "description":  "Grand banquet halls and luxurious suites inspired by royal Mughal and Rajput architecture.",
+                                                                                  "rooms_count":  "240+",
+                                                                                  "capacity_text":  "2000"
+                                                                              },
+                                                                              {
+                                                                                  "image":  "/img/wedding-gallery-1.png",
+                                                                                  "title":  "The Oberoi Rajvilas, Jaipur",
+                                                                                  "rating":  4.9,
+                                                                                  "linkUrl":  "/venues/the-oberoi-rajvilas-jaipur",
+                                                                                  "description":  "Luxury villas and private courtyards surrounded by lush greenery and historic temples.",
+                                                                                  "rooms_count":  "70+",
+                                                                                  "capacity_text":  "1500"
+                                                                              }
+                                                                          ],
+                                                               "is_active":  true,
+                                                               "source_mode":  "manual"
+                                                           },
+                                              "sourceType":  "STATIC"
+                                          },
+                                          {
+                                              "id":  "sec-dest_decor_ideas-1790765442486-6",
+                                              "type":  "dest_decor_ideas",
+                                              "order":  7,
+                                              "settings":  {
+                                                               "title":  "Royal Wedding Décor Ideas in Jaipur",
+                                                               "images":  [
+                                                                              {
+                                                                                  "image":  "/img/wedding-gallery-1.png",
+                                                                                  "title":  "Bridal Portrait",
+                                                                                  "description":  ""
+                                                                              },
+                                                                              {
+                                                                                  "image":  "/img/wedding-gallery-2.png",
+                                                                                  "title":  "Haldi \u0026 Pre-wedding",
+                                                                                  "description":  ""
+                                                                              },
+                                                                              {
+                                                                                  "image":  "/img/wedding-gallery-3.png",
+                                                                                  "title":  "Couple Reception",
+                                                                                  "description":  ""
+                                                                              }
+                                                                          ],
+                                                               "themes":  [
+                                                                              {
+                                                                                  "title":  "Royal Palace Theme",
+                                                                                  "description":  "Inspired by Jaipur\u0027s majestic forts and palaces, this décor style features grand chandeliers, golden accents, candlelit pathways, ornate seating, and luxurious drapery. Perfect for couples dreaming of a royal wedding surrounded by timeless grandeur and heritage charm."
+                                                                              },
+                                                                              {
+                                                                                  "title":  "Floral Luxury Theme",
+                                                                                  "description":  "Cascading floral mandaps, fragrant rose chandeliers, suspended carnations, and vibrant pastel botanical installations creating an enchanting garden atmosphere."
+                                                                              },
+                                                                              {
+                                                                                  "title":  "Traditional Rajasthani Theme",
+                                                                                  "description":  "Authentic marigold setups, block-print royal canopies, brass lanterns, mirror work cushions, and traditional jharokha backdrops."
+                                                                              },
+                                                                              {
+                                                                                  "title":  "Modern Luxury Theme",
+                                                                                  "description":  "Sleek geometric backdrops, crystal mirror walkways, contemporary LED ambient mood lighting, and minimalist luxury aesthetics."
+                                                                              }
+                                                                          ],
+                                                               "subtitle":  "Jaipur provides the perfect canvas for extraordinary wedding décor. From regal palace settings and grand floral installations to contemporary luxury designs, every celebration can be tailored to reflect your unique style.",
+                                                               "is_active":  true,
+                                                               "view_all_link":  "/services"
+                                                           },
+                                              "sourceType":  "STATIC"
+                                          },
+                                          {
+                                              "id":  "sec-dest_weather-1790765442486-7",
+                                              "type":  "dest_weather",
+                                              "order":  8,
+                                              "settings":  {
+                                                               "title":  "Weather in Jaipur for Weddings",
+                                                               "seasons":  [
+                                                                               {
+                                                                                   "tags":  "Perfect Weather Outdoor Function Palace Wedding Sunset Photography",
+                                                                                   "title":  "Winter Wedding Season",
+                                                                                   "seasonName":  "Winter Season",
+                                                                                   "description":  "Winter is the most popular season for destination weddings in Jaipur. Pleasant temperatures, clear skies, and comfortable evenings create the perfect setting for outdoor ceremonies, palace weddings, and grand receptions. The season also offers ideal conditions for wedding photography, guest experiences, and multi-day celebrations."
+                                                                               },
+                                                                               {
+                                                                                   "tags":  "Floral Bloom Pleasant Evenings Day Weddings Comfortable Climate",
+                                                                                   "title":  "Spring Wedding Season",
+                                                                                   "seasonName":  "Spring Season",
+                                                                                   "description":  "Spring brings blooming floral gardens, moderate sunny days, and breezy romantic evenings perfect for courtyard pheras and pool parties."
+                                                                               },
+                                                                               {
+                                                                                   "tags":  "Scenic Aravalli Hills Lush Gardens Cozy Ambience Value Season",
+                                                                                   "title":  "Monsoon Wedding Season",
+                                                                                   "seasonName":  "Monsoon Season",
+                                                                                   "description":  "Lush greenery transforms the surrounding Aravalli hills, creating breathtaking dramatic backdrops for intimate indoor palace weddings."
+                                                                               },
+                                                                               {
+                                                                                   "tags":  "AC Ballrooms Night Sangeet Luxury Staycations Cost-Effective",
+                                                                                   "title":  "Summer Wedding Season",
+                                                                                   "seasonName":  "Summer Season",
+                                                                                   "description":  "Ideal for indoor air-conditioned palatial ballrooms, night-time star-lit celebrations, and luxurious resort staycations."
+                                                                               }
+                                                                           ],
+                                                               "is_active":  true
+                                                           },
+                                              "sourceType":  "STATIC"
+                                          },
+                                          {
+                                              "id":  "sec-dest_suggested_venues-1790765442486-8",
+                                              "type":  "dest_suggested_venues",
+                                              "order":  9,
+                                              "settings":  {
+                                                               "title":  "Suggested Venues",
+                                                               "venues":  [
+                                                                              {
+                                                                                  "image":  "/img/delhi-gate.png",
+                                                                                  "title":  "Pushkar Heritage Resort",
+                                                                                  "rating":  4,
+                                                                                  "linkUrl":  "/venues",
+                                                                                  "description":  "Palaces, rich heritage, and luxury hospitality make Jaipur a dream destination.",
+                                                                                  "rooms_count":  "100+",
+                                                                                  "capacity_text":  "2500"
+                                                                              },
+                                                                              {
+                                                                                  "image":  "/img/delhi-gate.png",
+                                                                                  "title":  "The Lalit, New Delhi",
+                                                                                  "rating":  4,
+                                                                                  "linkUrl":  "/venues",
+                                                                                  "description":  "Palaces, rich heritage, and luxury hospitality make Jaipur a dream destination.",
+                                                                                  "rooms_count":  "100+",
+                                                                                  "capacity_text":  "2500"
+                                                                              },
+                                                                              {
+                                                                                  "image":  "/img/jaisalmer-killa.png",
+                                                                                  "title":  "Suryagarh, Jaisalmer",
+                                                                                  "rating":  4,
+                                                                                  "linkUrl":  "/venues",
+                                                                                  "description":  "Palaces, rich heritage, and luxury hospitality make Jaipur a dream destination.",
+                                                                                  "rooms_count":  "100+",
+                                                                                  "capacity_text":  "2500"
+                                                                              },
+                                                                              {
+                                                                                  "image":  "/img/fiestro-destination-5.png",
+                                                                                  "title":  "Ananta Spa \u0026 Resort, Pushkar",
+                                                                                  "rating":  4,
+                                                                                  "linkUrl":  "/venues",
+                                                                                  "description":  "Palaces, rich heritage, and luxury hospitality make Jaipur a dream destination.",
+                                                                                  "rooms_count":  "100+",
+                                                                                  "capacity_text":  "2500"
+                                                                              }
+                                                                          ],
+                                                               "is_active":  true,
+                                                               "source_mode":  "manual"
+                                                           },
+                                              "sourceType":  "STATIC"
+                                          },
+                                          {
+                                              "id":  "sec-dest_shopping-1790765442486-9",
+                                              "type":  "dest_shopping",
+                                              "order":  10,
+                                              "settings":  {
+                                                               "items":  [
+                                                                             {
+                                                                                 "image":  "/img/wedding-gallery-1.png",
+                                                                                 "title":  "Jewelry Shopping",
+                                                                                 "linkUrl":  "/shopping",
+                                                                                 "locationTag":  "Johari Bazaar"
+                                                                             },
+                                                                             {
+                                                                                 "image":  "/img/wedding-gallery-2.png",
+                                                                                 "title":  "Wedding Accessories",
+                                                                                 "linkUrl":  "/shopping",
+                                                                                 "locationTag":  "Bapu Bazaar"
+                                                                             },
+                                                                             {
+                                                                                 "image":  "/img/wedding-gallery-3.png",
+                                                                                 "title":  "Traditional Items",
+                                                                                 "linkUrl":  "/shopping",
+                                                                                 "locationTag":  "Tripolia Bazaar"
+                                                                             },
+                                                                             {
+                                                                                 "image":  "/img/wedding-gallery-1.png",
+                                                                                 "title":  "Footwear \u0026 Gifts",
+                                                                                 "linkUrl":  "/shopping",
+                                                                                 "locationTag":  "Nehru Bazaar"
+                                                                             }
+                                                                         ],
+                                                               "title":  "Wedding Shopping in Jaipur",
+                                                               "subtitle":  "From bridal jewellery and designer lehengas to handcrafted wedding favors, Jaipur offers endless shopping opportunities for couples and guests.",
+                                                               "is_active":  true
+                                                           },
+                                              "sourceType":  "STATIC"
+                                          },
+                                          {
+                                              "id":  "sec-dest_types_of_wedding-1790765442486-10",
+                                              "type":  "dest_types_of_wedding",
+                                              "order":  11,
+                                              "settings":  {
+                                                               "title":  "Types Of Wedding",
+                                                               "subtitle":  "Discover different types of weddings across India and worldwide, including destination weddings, palace weddings, beach weddings, mountain weddings, heritage weddings, and intimate celebrations tailored to every couple\u0027s dream.",
+                                                               "is_active":  true,
+                                                               "wedding_types":  [
+                                                                                     {
+                                                                                         "image":  "/img/delhi-gate.png",
+                                                                                         "title":  "Delhi",
+                                                                                         "linkUrl":  "/types-of-wedding",
+                                                                                         "description":  "Palaces, rich heritage, and luxury hospitality make Jaipur a dream destination."
+                                                                                     },
+                                                                                     {
+                                                                                         "image":  "/img/jaisalmer-killa.png",
+                                                                                         "title":  "Jaisalmer, Rajasthan",
+                                                                                         "linkUrl":  "/types-of-wedding",
+                                                                                         "description":  "Palaces, rich heritage, and luxury hospitality make Jaipur a dream destination."
+                                                                                     },
+                                                                                     {
+                                                                                         "image":  "/img/fiestro-destination-5.png",
+                                                                                         "title":  "Pushkar, Rajasthan",
+                                                                                         "linkUrl":  "/types-of-wedding",
+                                                                                         "description":  "Palaces, rich heritage, and luxury hospitality make Jaipur a dream destination."
+                                                                                     }
+                                                                                 ]
+                                                           },
+                                              "sourceType":  "STATIC"
+                                          },
+                                          {
+                                              "id":  "sec-dest_places_to_visit-1790765442486-11",
+                                              "type":  "dest_places_to_visit",
+                                              "order":  12,
+                                              "settings":  {
+                                                               "title":  "Places to Visit in Jaipur During Your Wedding",
+                                                               "places":  [
+                                                                              {
+                                                                                  "image":  "/img/wedding-gallery-1.png",
+                                                                                  "title":  "Nahargarh Fort",
+                                                                                  "linkUrl":  "/attractions/nahargarh-fort",
+                                                                                  "description":  "Perched high on the Aravalli hills, Nahargarh Fort offers sweeping sunset views of the entire Pink City skyline."
+                                                                              },
+                                                                              {
+                                                                                  "image":  "/img/wedding-gallery-2.png",
+                                                                                  "title":  "Amber Fort",
+                                                                                  "linkUrl":  "/attractions/amber-fort",
+                                                                                  "description":  "Experience the grandeur of Rajasthan at Amber Fort, known for its majestic architecture, royal courtyards, and stunning hilltop views. A must-visit landmark for guests exploring Jaipur\u0027s rich heritage."
+                                                                              },
+                                                                              {
+                                                                                  "image":  "/img/wedding-gallery-3.png",
+                                                                                  "title":  "Jal Mahal",
+                                                                                  "linkUrl":  "/attractions/jal-mahal",
+                                                                                  "description":  "Floating gracefully on the tranquil waters of Man Sagar Lake, Jal Mahal is an architectural marvel surrounded by serene hills."
+                                                                              }
+                                                                          ],
+                                                               "is_active":  true
+                                                           },
+                                              "sourceType":  "STATIC"
+                                          },
+                                          {
+                                              "id":  "sec-dest_reviews-1790765442486-12",
+                                              "type":  "dest_reviews",
+                                              "order":  13,
+                                              "settings":  {
+                                                               "title":  "Reviews That Speak Our Work",
+                                                               "reviews":  [
+                                                                               {
+                                                                                   "image":  "/img/fiestro-destination-5.png",
+                                                                                   "title":  "Rohit \u0026 Bhavya",
+                                                                                   "rating":  4,
+                                                                                   "subtitle":  "Destination Wedding · Jaipur",
+                                                                                   "description":  "From our very first meeting to the final farewell, everything was handled flawlessly. The team understood our vision perfectly and made every ceremony feel magical. We actually got to enjoy our own wedding without worrying about a single detail."
+                                                                               },
+                                                                               {
+                                                                                   "image":  "/img/delhi-gate.png",
+                                                                                   "title":  "Aman \u0026 Sneha",
+                                                                                   "rating":  4,
+                                                                                   "subtitle":  "Destination Wedding · Udaipur",
+                                                                                   "description":  "From our very first meeting to the final farewell, everything was handled flawlessly. The team understood our vision perfectly and made every ceremony feel magical. We actually got to enjoy our own wedding without worrying about a single detail."
+                                                                               },
+                                                                               {
+                                                                                   "image":  "/img/jaisalmer-killa.png",
+                                                                                   "title":  "Karan \u0026 Pooja",
+                                                                                   "rating":  4,
+                                                                                   "subtitle":  "Destination Wedding · Goa",
+                                                                                   "description":  "From our very first meeting to the final farewell, everything was handled flawlessly. The team understood our vision perfectly and made every ceremony feel magical. We actually got to enjoy our own wedding without worrying about a single detail."
+                                                                               },
+                                                                               {
+                                                                                   "image":  "/img/wedding-gallery-2.png",
+                                                                                   "title":  "Vikas \u0026 Ritu",
+                                                                                   "rating":  4,
+                                                                                   "subtitle":  "Destination Wedding · Jaisalmer",
+                                                                                   "description":  "From our very first meeting to the final farewell, everything was handled flawlessly. The team understood our vision perfectly and made every ceremony feel magical. We actually got to enjoy our own wedding without worrying about a single detail."
+                                                                               }
+                                                                           ],
+                                                               "is_active":  false
+                                                           },
+                                              "sourceType":  "STATIC"
+                                          },
+                                          {
+                                              "id":  "sec-dest_why_choose_fiestro-1790765442486-13",
+                                              "type":  "dest_why_choose_fiestro",
+                                              "order":  14,
+                                              "settings":  {
+                                                               "title":  "Why Choose Fiestro for Your Wedding Planning?",
+                                                               "features":  [
+                                                                                {
+                                                                                    "image":  "/img/delhi-gate.png",
+                                                                                    "title":  "End-to-End Wedding Planning",
+                                                                                    "description":  "From venue selection and guest management to décor, entertainment, hospitality, and logistics, we manage every aspect of your wedding journey, ensuring a seamless celebration."
+                                                                                },
+                                                                                {
+                                                                                    "image":  "/img/jaisalmer-killa.png",
+                                                                                    "title":  "Venue Selection \u0026 Booking",
+                                                                                    "description":  "Helping you discover and secure the perfect royal palace, luxury heritage resort, or grand banquet hall in Jaipur tailored to your style and guest list."
+                                                                                },
+                                                                                {
+                                                                                    "image":  "/img/wedding-gallery-2.png",
+                                                                                    "title":  "Customized Decor \u0026 Design",
+                                                                                    "description":  "Transforming venues with extraordinary floral setups, royal palace themes, intricate drapery, and contemporary aesthetic lighting for magical celebrations."
+                                                                                },
+                                                                                {
+                                                                                    "image":  "/img/wedding-gallery-3.png",
+                                                                                    "title":  "Guest Hospitality \u0026 Logistics",
+                                                                                    "description":  "Managing airport transfers, hotel check-ins, welcome hampers, and personalized guest assistance to ensure your guests experience royal warmth."
+                                                                                }
+                                                                            ],
+                                                               "subtitle":  "Planning a destination wedding requires expertise, creativity, and flawless execution. At Fiestro Events, we specialize in creating unforgettable wedding experiences at India\u0027s most stunning destinations. From royal palaces and luxury resorts to beachfront venues and mountain retreats, our team handles every detail with precision and care.",
+                                                               "is_active":  true
+                                                           },
+                                              "sourceType":  "STATIC"
+                                          },
+                                          {
+                                              "id":  "sec-dest_faqs-1790765442486-14",
+                                              "type":  "dest_faqs",
+                                              "order":  15,
+                                              "settings":  {
+                                                               "faqs":  [
+                                                                            {
+                                                                                "answer":  "An event planner manages every aspect of an event, including venue selection, décor, catering, entertainment, guest management, logistics, and on-site coordination to ensure a seamless experience.",
+                                                                                "question":  "What does an event planner do?"
+                                                                            },
+                                                                            {
+                                                                                "answer":  "Yes! While we specialize in Rajasthan destinations like Jaipur, Udaipur, and Jodhpur, we also organize destination weddings across Goa, Kerala, Delhi NCR, Mussoorie, Jim Corbett, and international destinations like UAE, Thailand, Vietnam, and Indonesia.",
+                                                                                "question":  "Do you plan destination weddings outside Rajasthan?"
+                                                                            },
+                                                                            {
+                                                                                "answer":  "Our services include venue selection, customized themes and decor, catering curation, photography \u0026 cinematography, guest hospitality \u0026 logistics, entertainment \u0026 celebrity management, and complete day-of wedding coordination.",
+                                                                                "question":  "What services are included in wedding planning?"
+                                                                            },
+                                                                            {
+                                                                                "answer":  "Absolutely. We tailor every wedding package to align with your vision and budget, offering cost optimization without compromising on quality or elegance.",
+                                                                                "question":  "Can you work within our specific budget?"
+                                                                            },
+                                                                            {
+                                                                                "answer":  "We recommend booking 6 to 12 months in advance, especially for peak wedding seasons and royal heritage venues, to ensure venue availability and seamless planning.",
+                                                                                "question":  "How far in advance should we hire an event planner?"
+                                                                            },
+                                                                            {
+                                                                                "answer":  "Simply reach out via our contact form, WhatsApp, or phone. Our team will schedule an initial consultation to understand your requirements, vision, guest count, and preferred dates.",
+                                                                                "question":  "How do we get started with Fiestro Events?"
+                                                                            }
+                                                                        ],
+                                                               "title":  "Frequently Asked Questions",
+                                                               "is_active":  true
+                                                           },
+                                              "sourceType":  "STATIC"
+                                          },
+                                          {
+                                              "id":  "sec-dest_seo_footer-1790765442486-15",
+                                              "type":  "dest_seo_footer",
+                                              "order":  16,
+                                              "settings":  {
+                                                               "title":  "About Fiestro Events Destination Wedding Planning",
+                                                               "content":  "At Fiestro Events, we understand that a wedding is more than just a ceremony—it is a once-in-a-lifetime celebration filled with emotions, traditions, and unforgettable memories. As one of India\u0027s trusted destination wedding planners, we specialize in designing and executing extraordinary weddings that reflect your personality, style, and vision. Whether you dream of a royal palace wedding in Rajasthan, a serene beach wedding in Goa, a luxurious resort celebration in Kerala, or an elegant international destination wedding, our team is dedicated to turning your dream into reality.\n\nWith years of experience in wedding planning and event management, Fiestro Events offers comprehensive solutions that cover every aspect of your celebration. From venue selection and wedding theme conceptualization to décor design, hospitality management, entertainment, catering coordination, logistics, and guest experiences, we ensure every detail is handled with precision and professionalism. Our goal is to create a seamless planning journey, allowing you to enjoy every moment without the stress of managing countless arrangements.\n\nWhat sets Fiestro Events apart is our commitment to personalization. We believe that no two weddings should be the same. Every couple has a unique story, and we strive to bring that story to life through thoughtfully curated experiences, customized décor concepts, cultural elements, and memorable celebrations. Whether you are planning an intimate wedding with close family or a grand multi-day destination wedding with hundreds of guests, we tailor every detail to match your expectations and budget.\n\nOur extensive network of luxury hotels, heritage palaces, beach resorts, decorators, entertainers, photographers, and hospitality partners enables us to deliver exceptional experiences across some of the most sought-after wedding destinations. From welcome celebrations and pre-wedding functions to the wedding ceremony and reception, we ensure flawless execution at every stage.\n\nAt Fiestro Events, we don\u0027t just plan weddings—we create experiences that leave lasting impressions on couples, families, and guests alike. With creativity, dedication, and meticulous attention to detail, we transform beautiful destinations into magical wedding celebrations. Whether you are looking for a luxury destination wedding, a royal wedding, a beach wedding, or a customized themed celebration, our team is here to make your special day truly extraordinary and unforgettable.",
+                                                               "is_active":  true
+                                                           },
+                                              "sourceType":  "STATIC"
+                                          }
+                                      ]
+                     },
+    "current_version":  2,
+    "created_by_name":  "Sajjan Gill",
+    "updated_by_name":  "Admin"
+}
